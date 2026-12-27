@@ -1,0 +1,3354 @@
+{
+  "data/g1_description/g1_29dof.xml": {
+    "bytes": 24728,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/g1_29dof.xml",
+    "sha256": "f599416f2d4d5f724f34278baccb6630166e28191be5f4b221af05cbf7e86245"
+  },
+  "data/g1_description/g1_29dof_rev_1_0.urdf": {
+    "bytes": 36227,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/g1_29dof_rev_1_0.urdf",
+    "sha256": "824ce02c2c1e489aa8dece47a10fe02d1872289c0e6d01ba51abd291e66b7b2c"
+  },
+  "data/g1_description/meshes/head_link.STL": {
+    "bytes": 932784,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/head_link.STL",
+    "sha256": "005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411"
+  },
+  "data/g1_description/meshes/left_ankle_pitch_link.STL": {
+    "bytes": 71184,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/left_ankle_pitch_link.STL",
+    "sha256": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d"
+  },
+  "data/g1_description/meshes/left_ankle_roll_link.STL": {
+    "bytes": 653384,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/left_ankle_roll_link.STL",
+    "sha256": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f"
+  },
+  "data/g1_description/meshes/left_elbow_link.STL": {
+    "bytes": 88784,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/left_elbow_link.STL",
+    "sha256": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3"
+  },
+  "data/g1_description/meshes/left_hip_pitch_link.STL": {
+    "bytes": 181684,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/left_hip_pitch_link.STL",
+    "sha256": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4"
+  },
+  "data/g1_description/meshes/left_hip_roll_link.STL": {
+    "bytes": 192184,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/left_hip_roll_link.STL",
+    "sha256": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf"
+  },
+  "data/g1_description/meshes/left_hip_yaw_link.STL": {
+    "bytes": 296284,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/left_hip_yaw_link.STL",
+    "sha256": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b"
+  },
+  "data/g1_description/meshes/left_knee_link.STL": {
+    "bytes": 854884,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/left_knee_link.STL",
+    "sha256": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477"
+  },
+  "data/g1_description/meshes/left_rubber_hand.STL": {
+    "bytes": 2287484,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/left_rubber_hand.STL",
+    "sha256": "cff2221a690fa69303f61fce68f2d155c1517b52efb6ca9262dd56e0bc6e70fe"
+  },
+  "data/g1_description/meshes/left_shoulder_pitch_link.STL": {
+    "bytes": 176784,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/left_shoulder_pitch_link.STL",
+    "sha256": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52"
+  },
+  "data/g1_description/meshes/left_shoulder_roll_link.STL": {
+    "bytes": 400284,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/left_shoulder_roll_link.STL",
+    "sha256": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88"
+  },
+  "data/g1_description/meshes/left_shoulder_yaw_link.STL": {
+    "bytes": 249184,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/left_shoulder_yaw_link.STL",
+    "sha256": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e"
+  },
+  "data/g1_description/meshes/left_wrist_pitch_link.STL": {
+    "bytes": 85984,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/left_wrist_pitch_link.STL",
+    "sha256": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9"
+  },
+  "data/g1_description/meshes/left_wrist_roll_link.STL": {
+    "bytes": 356184,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/left_wrist_roll_link.STL",
+    "sha256": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c"
+  },
+  "data/g1_description/meshes/left_wrist_roll_rubber_hand.STL": {
+    "bytes": 3484884,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/left_wrist_roll_rubber_hand.STL",
+    "sha256": "e81030abd023bd9e4a308ef376d814a2c12d684d8a7670c335bbd5cd7809c909"
+  },
+  "data/g1_description/meshes/left_wrist_yaw_link.STL": {
+    "bytes": 318684,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/left_wrist_yaw_link.STL",
+    "sha256": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b"
+  },
+  "data/g1_description/meshes/logo_link.STL": {
+    "bytes": 243384,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/logo_link.STL",
+    "sha256": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b"
+  },
+  "data/g1_description/meshes/pelvis.STL": {
+    "bytes": 1060884,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/pelvis.STL",
+    "sha256": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31"
+  },
+  "data/g1_description/meshes/pelvis_contour_link.STL": {
+    "bytes": 1805184,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/pelvis_contour_link.STL",
+    "sha256": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420"
+  },
+  "data/g1_description/meshes/right_ankle_pitch_link.STL": {
+    "bytes": 71184,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/right_ankle_pitch_link.STL",
+    "sha256": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9"
+  },
+  "data/g1_description/meshes/right_ankle_roll_link.STL": {
+    "bytes": 653784,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/right_ankle_roll_link.STL",
+    "sha256": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5"
+  },
+  "data/g1_description/meshes/right_elbow_link.STL": {
+    "bytes": 88784,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/right_elbow_link.STL",
+    "sha256": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab"
+  },
+  "data/g1_description/meshes/right_hip_pitch_link.STL": {
+    "bytes": 181284,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/right_hip_pitch_link.STL",
+    "sha256": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6"
+  },
+  "data/g1_description/meshes/right_hip_roll_link.STL": {
+    "bytes": 192684,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/right_hip_roll_link.STL",
+    "sha256": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6"
+  },
+  "data/g1_description/meshes/right_hip_yaw_link.STL": {
+    "bytes": 296284,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/right_hip_yaw_link.STL",
+    "sha256": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668"
+  },
+  "data/g1_description/meshes/right_knee_link.STL": {
+    "bytes": 852284,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/right_knee_link.STL",
+    "sha256": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8"
+  },
+  "data/g1_description/meshes/right_rubber_hand.STL": {
+    "bytes": 2192684,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/right_rubber_hand.STL",
+    "sha256": "99533b778bca6246144fa511bb9d4e555e075c641f2a0251e04372869cd99d67"
+  },
+  "data/g1_description/meshes/right_shoulder_pitch_link.STL": {
+    "bytes": 176784,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/right_shoulder_pitch_link.STL",
+    "sha256": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02"
+  },
+  "data/g1_description/meshes/right_shoulder_roll_link.STL": {
+    "bytes": 401884,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/right_shoulder_roll_link.STL",
+    "sha256": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81"
+  },
+  "data/g1_description/meshes/right_shoulder_yaw_link.STL": {
+    "bytes": 249984,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/right_shoulder_yaw_link.STL",
+    "sha256": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5"
+  },
+  "data/g1_description/meshes/right_wrist_pitch_link.STL": {
+    "bytes": 79584,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/right_wrist_pitch_link.STL",
+    "sha256": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477"
+  },
+  "data/g1_description/meshes/right_wrist_roll_link.STL": {
+    "bytes": 356084,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/right_wrist_roll_link.STL",
+    "sha256": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f"
+  },
+  "data/g1_description/meshes/right_wrist_roll_rubber_hand.STL": {
+    "bytes": 3481584,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/right_wrist_roll_rubber_hand.STL",
+    "sha256": "0729aff1ac4356f9314de13a46906267642e58bc47f0d8a7f17f6590a6242ccf"
+  },
+  "data/g1_description/meshes/right_wrist_yaw_link.STL": {
+    "bytes": 341484,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/right_wrist_yaw_link.STL",
+    "sha256": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6"
+  },
+  "data/g1_description/meshes/torso_link_rev_1_0.STL": {
+    "bytes": 2570584,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/torso_link_rev_1_0.STL",
+    "sha256": "11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723"
+  },
+  "data/g1_description/meshes/waist_roll_link_rev_1_0.STL": {
+    "bytes": 85884,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/waist_roll_link_rev_1_0.STL",
+    "sha256": "b67c347a05abc3e8ddae600d98a082bee273bb39f8e651647708b0a7140a8a97"
+  },
+  "data/g1_description/meshes/waist_support_link.STL": {
+    "bytes": 150484,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/waist_support_link.STL",
+    "sha256": "1fae9e1bb609848a1667d32eed8d6083ae443538a306843056a2a660f1b2926a"
+  },
+  "data/g1_description/meshes/waist_yaw_link_rev_1_0.STL": {
+    "bytes": 619984,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/g1_description/meshes/waist_yaw_link_rev_1_0.STL",
+    "sha256": "ec6db442b11f25eed898b5add07940c85d804f300de24dcbd264ccd8be7d554c"
+  },
+  "data/lafan1_g1/dance1_subject1.csv": {
+    "bytes": 1348661,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/dance1_subject1.csv",
+    "sha256": "e2a369e92e5ad076c5acffff7bce53157a0e6cd9e7e9f6a08dadfb1eb2928d8f"
+  },
+  "data/lafan1_g1/dance1_subject2.csv": {
+    "bytes": 1352694,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/dance1_subject2.csv",
+    "sha256": "3c2d37391ab08af18224f7a63ea55f1cd83480bdec779c320acb4d0b3062633e"
+  },
+  "data/lafan1_g1/dance1_subject3.csv": {
+    "bytes": 1349707,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/dance1_subject3.csv",
+    "sha256": "983ab290f7ac70fcd4baa56ea5321bc48522f613980986e4a0a83c884b940884"
+  },
+  "data/lafan1_g1/dance2_subject1.csv": {
+    "bytes": 2313604,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/dance2_subject1.csv",
+    "sha256": "f8611569a28fff323577ccb53021b0b189114510a284f76b234fc6e0e9f089e1"
+  },
+  "data/lafan1_g1/dance2_subject2.csv": {
+    "bytes": 2321777,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/dance2_subject2.csv",
+    "sha256": "85af86f623b3f7cf329bed84088382989f11df11025d305ad5aa1600e8f6828a"
+  },
+  "data/lafan1_g1/dance2_subject3.csv": {
+    "bytes": 2313921,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/dance2_subject3.csv",
+    "sha256": "487bcfa3710811acf6fcb2b6c916a79cec8e84fb5494b9b04361c0800852d83a"
+  },
+  "data/lafan1_g1/dance2_subject4.csv": {
+    "bytes": 2315855,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/dance2_subject4.csv",
+    "sha256": "e057410a0e7ec0618f58a5d5eceafe686ca292c9ad4dd3c4068eaad15283a46f"
+  },
+  "data/lafan1_g1/dance2_subject5.csv": {
+    "bytes": 2314214,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/dance2_subject5.csv",
+    "sha256": "2d10031bb293d20ccf6fd8aa76e00d4a5d8dc92cba5f59773d48cc9c8b25637f"
+  },
+  "data/lafan1_g1/fallAndGetUp1_subject1.csv": {
+    "bytes": 1725253,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/fallAndGetUp1_subject1.csv",
+    "sha256": "97e98a9cac5150917bc5a2ca3517759a3f3c380582cde5e92ad663c1e0553e12"
+  },
+  "data/lafan1_g1/fallAndGetUp1_subject4.csv": {
+    "bytes": 1723485,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/fallAndGetUp1_subject4.csv",
+    "sha256": "5e9cf9acddc62a8646151567fffac09c7e088186d87a9a8543743cac517ddf0b"
+  },
+  "data/lafan1_g1/fallAndGetUp1_subject5.csv": {
+    "bytes": 1725138,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/fallAndGetUp1_subject5.csv",
+    "sha256": "55a22ca723f26170aae8529ccb26dbda9bf2cb816b4f29eed3c57260dadb05ca"
+  },
+  "data/lafan1_g1/fallAndGetUp2_subject2.csv": {
+    "bytes": 1677557,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/fallAndGetUp2_subject2.csv",
+    "sha256": "49ae9726ae176b10b1213b441535946ffcca93586e1091e8398e239f4a049a47"
+  },
+  "data/lafan1_g1/fallAndGetUp2_subject3.csv": {
+    "bytes": 1678683,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/fallAndGetUp2_subject3.csv",
+    "sha256": "fa6e33725a450789160c8f3220b0a5e9001798f023fd14e3ff6c230a0829d75d"
+  },
+  "data/lafan1_g1/fallAndGetUp3_subject1.csv": {
+    "bytes": 1043143,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/fallAndGetUp3_subject1.csv",
+    "sha256": "fc00701411a270a9ab61c321ba836ba36437c61630c65f8fe276ac851f23ccd7"
+  },
+  "data/lafan1_g1/fight1_subject2.csv": {
+    "bytes": 2524033,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/fight1_subject2.csv",
+    "sha256": "c9ae5b9d90258061dfc79f617eaded73f2dde581fe37ac2d8e6b229c1a4a0ecb"
+  },
+  "data/lafan1_g1/fight1_subject3.csv": {
+    "bytes": 2512647,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/fight1_subject3.csv",
+    "sha256": "013b7219ddbbb37d17483d2bd0c28ae3d4307c2fec6d4180feed27c65d2acfcd"
+  },
+  "data/lafan1_g1/fight1_subject5.csv": {
+    "bytes": 2531701,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/fight1_subject5.csv",
+    "sha256": "d1490265b7b8ee5ac488853a3933ebdaee8ba6c9ecb5ef300146330b51b8c0dc"
+  },
+  "data/lafan1_g1/fightAndSports1_subject1.csv": {
+    "bytes": 2521797,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/fightAndSports1_subject1.csv",
+    "sha256": "076c2614df1a155e52c2b14074da8aa3b209176d930d2e3ffd059a9e9847fdc2"
+  },
+  "data/lafan1_g1/fightAndSports1_subject4.csv": {
+    "bytes": 2516936,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/fightAndSports1_subject4.csv",
+    "sha256": "83e2f3ec77ab9d3edc43c73e1894b0be2d9d0b2361098294bb178ab5cf32a1d9"
+  },
+  "data/lafan1_g1/jumps1_subject1.csv": {
+    "bytes": 2502300,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/jumps1_subject1.csv",
+    "sha256": "3f55c1a0f87564044a71817d62dc2a40aa76332aa1cab3f1c817333a197c78c2"
+  },
+  "data/lafan1_g1/jumps1_subject2.csv": {
+    "bytes": 2501224,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/jumps1_subject2.csv",
+    "sha256": "fde765a738e3aa586be3694163795502d4dc932757178956f4512e7c9d317a58"
+  },
+  "data/lafan1_g1/jumps1_subject5.csv": {
+    "bytes": 2509391,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/jumps1_subject5.csv",
+    "sha256": "2f678d598faa9746aff778e92518970f51f0b1e08a10f05d0423a7cda3b9183c"
+  },
+  "data/lafan1_g1/run1_subject2.csv": {
+    "bytes": 2445458,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/run1_subject2.csv",
+    "sha256": "ec02af4447a62214a6fec6afff60c75d0ecc8f80f8fb45e3cd4119fed9ceac8d"
+  },
+  "data/lafan1_g1/run1_subject5.csv": {
+    "bytes": 2439981,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/run1_subject5.csv",
+    "sha256": "eacc38d7d6f5d7f32bfefcdf5d91510fea5f815000be870f91cc6e3483a126f6"
+  },
+  "data/lafan1_g1/run2_subject1.csv": {
+    "bytes": 2509227,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/run2_subject1.csv",
+    "sha256": "ae64767c4b4e8f59578c22c5848cefc569923fea8bd3755c8dfb02b5313773da"
+  },
+  "data/lafan1_g1/run2_subject4.csv": {
+    "bytes": 2510023,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/run2_subject4.csv",
+    "sha256": "2f0331426b74be03e87a2364733f8bf3262debdea54ab2c5059c2b707cff06f7"
+  },
+  "data/lafan1_g1/sprint1_subject2.csv": {
+    "bytes": 2803922,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/sprint1_subject2.csv",
+    "sha256": "7babbd9d0a3cebf040709cb75fbf4268e925e337a2d44600dcce3d3b2d24a818"
+  },
+  "data/lafan1_g1/sprint1_subject4.csv": {
+    "bytes": 2790147,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/sprint1_subject4.csv",
+    "sha256": "96d207b15323ef823274aa73ea1c2aaea7e98b4fe0f6de217332763bdf04ce00"
+  },
+  "data/lafan1_g1/walk1_subject1.csv": {
+    "bytes": 2670866,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/walk1_subject1.csv",
+    "sha256": "68c7887438e94f1f3d9ebacd3a8ce59251a22c7b05129a0f5d7cacaedc48c28d"
+  },
+  "data/lafan1_g1/walk1_subject2.csv": {
+    "bytes": 2679529,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/walk1_subject2.csv",
+    "sha256": "f8e6ccd5df574dcc5343a0a83d12efddfb5b34578b8b2f00582cb8098ed7fffc"
+  },
+  "data/lafan1_g1/walk1_subject5.csv": {
+    "bytes": 2666583,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/walk1_subject5.csv",
+    "sha256": "5421216dfbd2f16a90b5a7a52d4530b6269f7f9407f7ccfd09b5e5d3a72117af"
+  },
+  "data/lafan1_g1/walk2_subject1.csv": {
+    "bytes": 2435737,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/walk2_subject1.csv",
+    "sha256": "51cf310f14ecbb8be1f41ea09345df0c89024ff884fb9ab881cac339f820c787"
+  },
+  "data/lafan1_g1/walk2_subject3.csv": {
+    "bytes": 2434750,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/walk2_subject3.csv",
+    "sha256": "43a4342a9534ebb49e0dd9ef11ff40bf8a11d4925dac86352ebc7e7ae1220644"
+  },
+  "data/lafan1_g1/walk2_subject4.csv": {
+    "bytes": 2437156,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/walk2_subject4.csv",
+    "sha256": "d8e8d0383a64f0277218c0c490d55e4fcc20bd14776c0c8772f38a0cd4b88679"
+  },
+  "data/lafan1_g1/walk3_subject1.csv": {
+    "bytes": 2516748,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/walk3_subject1.csv",
+    "sha256": "22ab870d9957a62c1dfe3c1ec0a8a9af84c6c965065fff6fc936c3fac21d16eb"
+  },
+  "data/lafan1_g1/walk3_subject2.csv": {
+    "bytes": 2534462,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/walk3_subject2.csv",
+    "sha256": "55e8b8fe0e6a9a62b1f437985c4456055d750c75f46a17adbcbe3392fd33c674"
+  },
+  "data/lafan1_g1/walk3_subject3.csv": {
+    "bytes": 2524188,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/walk3_subject3.csv",
+    "sha256": "2819b75eceef11856e9c3e7aea931eafcd03dddb0d5c1f68353ba0b3dd9fc574"
+  },
+  "data/lafan1_g1/walk3_subject4.csv": {
+    "bytes": 2519731,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/walk3_subject4.csv",
+    "sha256": "11a79dd8c534a562b99abdb42a221064b2b2166948d088f7ca9b63ac13f25368"
+  },
+  "data/lafan1_g1/walk3_subject5.csv": {
+    "bytes": 2557372,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/walk3_subject5.csv",
+    "sha256": "2f2878a45d6345d78d5f7a1d35ab05cc96cf5d22b1be822bb4b07eab99096b85"
+  },
+  "data/lafan1_g1/walk4_subject1.csv": {
+    "bytes": 1687675,
+    "mode": "0o664",
+    "path": "blinkmimic-main/data/lafan1_g1/walk4_subject1.csv",
+    "sha256": "03fe681190873e70d2b5635dc35aa228084136fcd61f1a0dcfcd6c25e12cdbaa"
+  },
+  "rebuild/runs/cl101/jacobian/T3/args.json": {
+    "bytes": 1802,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T3/args.json",
+    "sha256": "64da9a04001cba8009ecd3d9a02abf0b8143ec2bbf4c5bd83bbffbe6eccda65f",
+    "bundle_sha256": "1cdcb9388ba5de6512b5f28c5ca3d582c06a102ea514639addfc19bf624a88ec",
+    "bundle_bytes": 1793
+  },
+  "rebuild/runs/cl101/jacobian/T3/last.pt": {
+    "bytes": 146544293,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T3/last.pt",
+    "sha256": "c6e2bea20a95990b59b059bc173f36e1fa100a9a96e7a27b28a84ee699599a4f"
+  },
+  "rebuild/runs/cl101/jacobian/T3/mem/joint.json": {
+    "bytes": 727,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T3/mem/joint.json",
+    "sha256": "99d935a71abbe8bb95f3b0c6968db98fa237ef344f512da7d2b9d8bf58669d7e"
+  },
+  "rebuild/runs/cl101/jacobian/T3/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T3/mem/joint.npz",
+    "sha256": "e8698cf336a687876d6cc011e41c6ed470a888933bbc8e5cdf80e30ac29d9df7"
+  },
+  "rebuild/runs/cl101/jacobian/T3/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T3/mem/moments.json",
+    "sha256": "eadbb870313dafabe83ff98ee7dfdba30f714a8f2e017f5608246239943fe075"
+  },
+  "rebuild/runs/cl101/jacobian/T3/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T3/mem/moments.npz",
+    "sha256": "bc748c56c00a1fef56a9a0fc95ea85effdb26741b8cd06fe29938651beb48eed"
+  },
+  "rebuild/runs/cl101/jacobian/T3/mem/recover.json": {
+    "bytes": 962,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T3/mem/recover.json",
+    "sha256": "555dee566dc0adca3be07cdf446d48998db83bf467c9b26c52b8ee8f192a4384"
+  },
+  "rebuild/runs/cl101/jacobian/T3/mem/recover.npz": {
+    "bytes": 8954,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T3/mem/recover.npz",
+    "sha256": "e6a888de3d9fbb2a47cc7ed85f82e3a33387970d0123adb9dd4f1c241d15b730"
+  },
+  "rebuild/runs/cl101/jacobian/T3/train_log.csv": {
+    "bytes": 1736,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T3/train_log.csv",
+    "sha256": "4bb7ae55298d0a6197689846d350237c9c2ed0cda7468ff4d0ea3dc4169411d3"
+  },
+  "rebuild/runs/cl101/jacobian/T4/args.json": {
+    "bytes": 1802,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T4/args.json",
+    "sha256": "fe35298227bcc345db7ce881d6dd30f36af6d076782bcc17feef3226267ff960",
+    "bundle_sha256": "0c097a914ba4e1e44582fe5b0ea0ebe7e67c27fca5dff3cf22ca10877b1a6da1",
+    "bundle_bytes": 1793
+  },
+  "rebuild/runs/cl101/jacobian/T4/last.pt": {
+    "bytes": 146540773,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T4/last.pt",
+    "sha256": "a9e6c155bf121650b9cfec349772bcc1f2d7c5d72c55d23a2bdd3b8df879808a"
+  },
+  "rebuild/runs/cl101/jacobian/T4/mem/joint.json": {
+    "bytes": 725,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T4/mem/joint.json",
+    "sha256": "a87ac0257aee62b81f1e52fccb4a72118f7fd5cb9551922b4b8633e58bb64d76"
+  },
+  "rebuild/runs/cl101/jacobian/T4/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T4/mem/joint.npz",
+    "sha256": "b6b5e3b8e90ba500be152aa55ba8a2c4a1a40bd2b2b68e2cf7fc99629801198d"
+  },
+  "rebuild/runs/cl101/jacobian/T4/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T4/mem/moments.json",
+    "sha256": "aa5596d36d3a0d31ab4d4f2452e4ecf9ed8b46138de80f6aa8818edba7e0d5e0"
+  },
+  "rebuild/runs/cl101/jacobian/T4/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T4/mem/moments.npz",
+    "sha256": "1392affab9fd8cd442c925114c4aff651fba108d1d04a0967766a333f42456a5"
+  },
+  "rebuild/runs/cl101/jacobian/T4/mem/recover.json": {
+    "bytes": 945,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T4/mem/recover.json",
+    "sha256": "e7b3fbb2816dae00d8127d1497979be68c0eb7dc484eba4177b28bf06997e225"
+  },
+  "rebuild/runs/cl101/jacobian/T4/mem/recover.npz": {
+    "bytes": 4850,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T4/mem/recover.npz",
+    "sha256": "1b6ea2ab53a9d24b755cba3d4e10ba071e65e48d1b29687ddf10054fb07b3457"
+  },
+  "rebuild/runs/cl101/jacobian/T4/train_log.csv": {
+    "bytes": 1757,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T4/train_log.csv",
+    "sha256": "fa64b8913813449ae168bb449d2a558b0ce6ac5303e9f0fbd1473ed9604632ea"
+  },
+  "rebuild/runs/cl101/jacobian/T5/args.json": {
+    "bytes": 1802,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T5/args.json",
+    "sha256": "182386d952fc7b09a6c481554e055720235c932e02e7858eaa0d83c4515497b7",
+    "bundle_sha256": "be55ec5d08b903e5da1abf8cd0d50aa14d386a64af61dcfdb5627ec3898552b6",
+    "bundle_bytes": 1793
+  },
+  "rebuild/runs/cl101/jacobian/T5/last.pt": {
+    "bytes": 146560293,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T5/last.pt",
+    "sha256": "84739d4a247903cf84e9b4088a7c42e1515749e7ca80b7567f32387bcc1cbe3c"
+  },
+  "rebuild/runs/cl101/jacobian/T5/mem/joint.json": {
+    "bytes": 726,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T5/mem/joint.json",
+    "sha256": "9c861f768996a96dea28f7296b444777de5b500eace9d6f388de277a97f37f9b"
+  },
+  "rebuild/runs/cl101/jacobian/T5/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T5/mem/joint.npz",
+    "sha256": "ead23bda137775016fbd6d74ccaa35067ede736f2950918897f0a14e09880cb0"
+  },
+  "rebuild/runs/cl101/jacobian/T5/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T5/mem/moments.json",
+    "sha256": "06398d3e855846b1ef3b38b75b188acf2ea44a268f455b50b917e179f22ddaf5"
+  },
+  "rebuild/runs/cl101/jacobian/T5/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T5/mem/moments.npz",
+    "sha256": "0708c32279e478f5a4e3957f4e68abd439d783841e82a44248be1a0bc7ca2bf9"
+  },
+  "rebuild/runs/cl101/jacobian/T5/mem/recover.json": {
+    "bytes": 973,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T5/mem/recover.json",
+    "sha256": "8fce73f2d547703cecc451c8adffbf651da63571f08279eb18aa8524b39ac929"
+  },
+  "rebuild/runs/cl101/jacobian/T5/mem/recover.npz": {
+    "bytes": 11006,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T5/mem/recover.npz",
+    "sha256": "37d24e8e1150a53ccd5c079823c58a7a3e992eb257cdd937519ff729dd71a439"
+  },
+  "rebuild/runs/cl101/jacobian/T5/train_log.csv": {
+    "bytes": 1747,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T5/train_log.csv",
+    "sha256": "a697446dfc450fd54950bb2ca4ed792d05133ca11b0025a485345988e25802b1"
+  },
+  "rebuild/runs/cl101/jacobian/T6/args.json": {
+    "bytes": 1802,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T6/args.json",
+    "sha256": "889f4fbb0e54eeb59fe927da9232864873fce6a1ce390101df638faf201c2978",
+    "bundle_sha256": "e9b56ba95bbc01cfe0078b26a14ee98de5a0d3a96da152d0f4caf21219602998",
+    "bundle_bytes": 1793
+  },
+  "rebuild/runs/cl101/jacobian/T6/last.pt": {
+    "bytes": 146554213,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T6/last.pt",
+    "sha256": "3a4205f0ecb0bb621998804f07f7ec53205fc8057147b7addf7e88ee4fd50039"
+  },
+  "rebuild/runs/cl101/jacobian/T6/mem/joint.json": {
+    "bytes": 727,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T6/mem/joint.json",
+    "sha256": "a79a20352aa14661a597e17e2fc0187ec1b4683bd7a32c9099197543aaa39240"
+  },
+  "rebuild/runs/cl101/jacobian/T6/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T6/mem/joint.npz",
+    "sha256": "179444c2a54950c4c20f795e06e74e28f8e4f27796416b2047b3ad77c46c352b"
+  },
+  "rebuild/runs/cl101/jacobian/T6/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T6/mem/moments.json",
+    "sha256": "109974e1fe4d8f11aa2ca2fc0ea17a91ee72e051f0c93676b9876e73bf0bf311"
+  },
+  "rebuild/runs/cl101/jacobian/T6/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T6/mem/moments.npz",
+    "sha256": "8202b301e73d7fdb5f16b02882f36b364347b9ad83afcab4d2277a5635dca160"
+  },
+  "rebuild/runs/cl101/jacobian/T6/mem/recover.json": {
+    "bytes": 989,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T6/mem/recover.json",
+    "sha256": "20f92ae23ad32787c4cbba40ccf9efb5aac62145059691ad0deadb70797783f4"
+  },
+  "rebuild/runs/cl101/jacobian/T6/mem/recover.npz": {
+    "bytes": 15110,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T6/mem/recover.npz",
+    "sha256": "0565379a7366239173f84de36e62879b27feea5a28a46ccc66aa5d7b3969350c"
+  },
+  "rebuild/runs/cl101/jacobian/T6/train_log.csv": {
+    "bytes": 1725,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T6/train_log.csv",
+    "sha256": "8e2ee23444c90806f323097104621a20a71cd5269b9b8eda087a55f86c712631"
+  },
+  "rebuild/runs/cl101/jacobian/T7/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T7/mem/moments.json",
+    "sha256": "2af23a58c0b9e4e7a4bbcee906600c99621400f603bc524ed9c40476d886c9c8"
+  },
+  "rebuild/runs/cl101/jacobian/T7/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T7/mem/moments.npz",
+    "sha256": "d1692ef8957d5873f9baed2ac5c8fc359c195c5a4e095be0c1ebb953aa523db9"
+  },
+  "rebuild/runs/cl101/jacobian/T7/train_log.csv": {
+    "bytes": 1718,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T7/train_log.csv",
+    "sha256": "e9426aa645b3fb3dacdb2b3306fa3e83790906f77397fe02e5950f0b2789ed31"
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/__init__.py": {
+    "bytes": 0,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_bytes": 0
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/buffer.py": {
+    "bytes": 5880,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/buffer.py",
+    "sha256": "f7cf576e76534ab1828d09444f865e27e66c3eb76c874e9273326be59b1bb541",
+    "bundle_sha256": "f7cf576e76534ab1828d09444f865e27e66c3eb76c874e9273326be59b1bb541",
+    "bundle_bytes": 5880
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/cl28_distill.py": {
+    "bytes": 2353,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/cl28_distill.py",
+    "sha256": "db9329a8f459e67e2cbb6144d0f862d1fd5e630d319901da12c06692d3fb2345",
+    "bundle_sha256": "db9329a8f459e67e2cbb6144d0f862d1fd5e630d319901da12c06692d3fb2345",
+    "bundle_bytes": 2353
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/conflict.py": {
+    "bytes": 3790,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/conflict.py",
+    "sha256": "3e0e6ffb56cae0f5f0f2f4cedccc6d0f125b7d77bfaff9d0cccee0a0b7ca4b7b",
+    "bundle_sha256": "3e0e6ffb56cae0f5f0f2f4cedccc6d0f125b7d77bfaff9d0cccee0a0b7ca4b7b",
+    "bundle_bytes": 3790
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/dr.py": {
+    "bytes": 15121,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/dr.py",
+    "sha256": "62e1258cdbf34ca39133af57bbf5aeb63faf7e96e47bf120b02d9b8eeb7c3a66",
+    "bundle_sha256": "62e1258cdbf34ca39133af57bbf5aeb63faf7e96e47bf120b02d9b8eeb7c3a66",
+    "bundle_bytes": 15121
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/env.py": {
+    "bytes": 25840,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/env.py",
+    "sha256": "94cebe50bcaa2f57e8cb7fe793be288de3e60dcf14693ff6627905e9da959aa8",
+    "bundle_sha256": "94cebe50bcaa2f57e8cb7fe793be288de3e60dcf14693ff6627905e9da959aa8",
+    "bundle_bytes": 25840
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/evaluate.py": {
+    "bytes": 9762,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/evaluate.py",
+    "sha256": "b550776f6b72962e4e4f75a91129b68fa831621249f61958a78ae18e2749fee7",
+    "bundle_sha256": "b550776f6b72962e4e4f75a91129b68fa831621249f61958a78ae18e2749fee7",
+    "bundle_bytes": 9762
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/feedback31.py": {
+    "bytes": 2463,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/feedback31.py",
+    "sha256": "f3efc0b424f5ec7c300deac1bd5b58d3e58617acfdfe9abb717d7c3e3584b81f",
+    "bundle_sha256": "f3efc0b424f5ec7c300deac1bd5b58d3e58617acfdfe9abb717d7c3e3584b81f",
+    "bundle_bytes": 2463
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/g1/__init__.py": {
+    "bytes": 0,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/g1/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_bytes": 0
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/g1/g1_constants.py": {
+    "bytes": 5837,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/g1/g1_constants.py",
+    "sha256": "55667b848fa075ef187ff82717f403365f87b9f8988a1d20c1990faf3836fe0d",
+    "bundle_sha256": "55667b848fa075ef187ff82717f403365f87b9f8988a1d20c1990faf3836fe0d",
+    "bundle_bytes": 5837
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/g1/motion_io.py": {
+    "bytes": 2388,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/g1/motion_io.py",
+    "sha256": "342975c1c4a45da3dc80340453c9cf10d8cf84586b9c34603e506f6084de5a69",
+    "bundle_sha256": "342975c1c4a45da3dc80340453c9cf10d8cf84586b9c34603e506f6084de5a69",
+    "bundle_bytes": 2388
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/kinematics.py": {
+    "bytes": 4147,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/kinematics.py",
+    "sha256": "9941b09d15dffce47fcf48aca55f4dd1bcaa21487a4fd5380a7e73854ad0f27a",
+    "bundle_sha256": "9941b09d15dffce47fcf48aca55f4dd1bcaa21487a4fd5380a7e73854ad0f27a",
+    "bundle_bytes": 4147
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/local.py": {
+    "bytes": 813,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/local.py",
+    "sha256": "e090ed0baa99c555d19d6092ed66b76fa56bfe455015359606d83bc873e1540b",
+    "bundle_sha256": "e090ed0baa99c555d19d6092ed66b76fa56bfe455015359606d83bc873e1540b",
+    "bundle_bytes": 813
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/mdp.py": {
+    "bytes": 10323,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/mdp.py",
+    "sha256": "103ded66e47e530b64c34296db6467e14f20ddbaf4686caa51158ae1efecd87a",
+    "bundle_sha256": "103ded66e47e530b64c34296db6467e14f20ddbaf4686caa51158ae1efecd87a",
+    "bundle_bytes": 10323
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/mirror.py": {
+    "bytes": 1855,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/mirror.py",
+    "sha256": "59451e0d93d6e2aae36ff9c60a5edde4ac5d253f4038c1650e45e23da81fc7b9",
+    "bundle_sha256": "59451e0d93d6e2aae36ff9c60a5edde4ac5d253f4038c1650e45e23da81fc7b9",
+    "bundle_bytes": 1855
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/motion.py": {
+    "bytes": 7638,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/motion.py",
+    "sha256": "834d2b22c30bb5b3a2ad436cb409d5c8a3367bb84471946b582d4ca6278f1db0",
+    "bundle_sha256": "834d2b22c30bb5b3a2ad436cb409d5c8a3367bb84471946b582d4ca6278f1db0",
+    "bundle_bytes": 7638
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/networks.py": {
+    "bytes": 14856,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/networks.py",
+    "sha256": "63274a9f9f45d696e7ce533a85fbf70ab86f1257f0e77ef208dbc464ef86485a",
+    "bundle_sha256": "63274a9f9f45d696e7ce533a85fbf70ab86f1257f0e77ef208dbc464ef86485a",
+    "bundle_bytes": 14856
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/objective.py": {
+    "bytes": 1206,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/objective.py",
+    "sha256": "ae4964f37c17bc18a9efd973ed55de7dce7cfd7ac499ed25ea3e82e7c6c5e8bf",
+    "bundle_sha256": "ae4964f37c17bc18a9efd973ed55de7dce7cfd7ac499ed25ea3e82e7c6c5e8bf",
+    "bundle_bytes": 1206
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/optim.py": {
+    "bytes": 12141,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/optim.py",
+    "sha256": "f1358c1aebd14e4215766dccdd614cfa3cf5b8abc9c85e5b888d0661adef1816",
+    "bundle_sha256": "f1358c1aebd14e4215766dccdd614cfa3cf5b8abc9c85e5b888d0661adef1816",
+    "bundle_bytes": 12141
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/protect34.py": {
+    "bytes": 7018,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/protect34.py",
+    "sha256": "b598317ca2a02a5a06b22a0ebcec5608ef6e80a3a7f1a99521d55ecad3407041",
+    "bundle_sha256": "b598317ca2a02a5a06b22a0ebcec5608ef6e80a3a7f1a99521d55ecad3407041",
+    "bundle_bytes": 7018
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/reflection31.py": {
+    "bytes": 1549,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/reflection31.py",
+    "sha256": "cbbac11d16a6f4fb1c24f2c9b0f333dc076d820f178519024fae3addd58f7ea6",
+    "bundle_sha256": "cbbac11d16a6f4fb1c24f2c9b0f333dc076d820f178519024fae3addd58f7ea6",
+    "bundle_bytes": 1549
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/robot.py": {
+    "bytes": 3000,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/robot.py",
+    "sha256": "1f3f91d00d8020325d29df72eeedcc0262d013daaa2dc45701542e02fe1733ae",
+    "bundle_sha256": "1f3f91d00d8020325d29df72eeedcc0262d013daaa2dc45701542e02fe1733ae",
+    "bundle_bytes": 3000
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/rotations.py": {
+    "bytes": 5879,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/rotations.py",
+    "sha256": "c06b07af580994a4bc71d650cd9d186e4249499ebdd0bc67833e7388cf7ae6ad",
+    "bundle_sha256": "c06b07af580994a4bc71d650cd9d186e4249499ebdd0bc67833e7388cf7ae6ad",
+    "bundle_bytes": 5879
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/sensing.py": {
+    "bytes": 11611,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/sensing.py",
+    "sha256": "765a7931039c9ebe7f524a28f60571647721bbc0503522db2589b09e4698c378",
+    "bundle_sha256": "765a7931039c9ebe7f524a28f60571647721bbc0503522db2589b09e4698c378",
+    "bundle_bytes": 11611
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/tied31.py": {
+    "bytes": 2185,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/tied31.py",
+    "sha256": "4faf39c5d91c51da93e2a3dddc1ac1052342d61ffb37975b37be1f092311139a",
+    "bundle_sha256": "4faf39c5d91c51da93e2a3dddc1ac1052342d61ffb37975b37be1f092311139a",
+    "bundle_bytes": 2185
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/train.py": {
+    "bytes": 60502,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/train.py",
+    "sha256": "6c2d895675f6155d0f1f3d8f0d46c39291bb2aef6f398f4f8befa28e37e0bb75",
+    "bundle_sha256": "6c2d895675f6155d0f1f3d8f0d46c39291bb2aef6f398f4f8befa28e37e0bb75",
+    "bundle_bytes": 60502
+  },
+  "rebuild/runs/cl101/jacobian_src/src/blinkmimic/variant.py": {
+    "bytes": 1376,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian_src/src/blinkmimic/variant.py",
+    "sha256": "4722db982aa658803709158a25503323efaaa2509cc60ff797f80fa07702d289",
+    "bundle_sha256": "4722db982aa658803709158a25503323efaaa2509cc60ff797f80fa07702d289",
+    "bundle_bytes": 1376
+  },
+  "rebuild/runs/cl101/memory101.py": {
+    "bytes": 13085,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/memory101.py",
+    "sha256": "47604796b95ac6b9a72ab5794eade1e52a2a3692b7ec604024235d7d90920e79",
+    "bundle_sha256": "47604796b95ac6b9a72ab5794eade1e52a2a3692b7ec604024235d7d90920e79",
+    "bundle_bytes": 13085
+  },
+  "rebuild/runs/cl101/prepare101.py": {
+    "bytes": 2435,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/prepare101.py",
+    "sha256": "93f8e79298c63c97cdb244727b625bff2444b7255776e705fb938e463115c1ff",
+    "bundle_sha256": "93f8e79298c63c97cdb244727b625bff2444b7255776e705fb938e463115c1ff",
+    "bundle_bytes": 2435
+  },
+  "rebuild/runs/cl101/protocol.json": {
+    "bytes": 3784,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/protocol.json",
+    "sha256": "ce4e68bff568f749982d2dec26723f53f5b45f2ef0bd181e430982d82058a816",
+    "bundle_sha256": "ce4e68bff568f749982d2dec26723f53f5b45f2ef0bd181e430982d82058a816",
+    "bundle_bytes": 3784
+  },
+  "rebuild/runs/cl101/score_stage.py": {
+    "bytes": 8158,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/score_stage.py",
+    "sha256": "ec0f06bf54811f5e6d9f8745f849548d745feca10d0b570d2afa517574f84a34",
+    "bundle_sha256": "ec0f06bf54811f5e6d9f8745f849548d745feca10d0b570d2afa517574f84a34",
+    "bundle_bytes": 8158
+  },
+  "rebuild/runs/cl110/build110.py": {
+    "bytes": 8659,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl110/build110.py",
+    "sha256": "82be7ff58373422c5858340c15233503cceb08ac48f605fa51d28ef4ca1876b4",
+    "bundle_sha256": "82be7ff58373422c5858340c15233503cceb08ac48f605fa51d28ef4ca1876b4",
+    "bundle_bytes": 8659
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/__init__.py": {
+    "bytes": 0,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_bytes": 0
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/buffer.py": {
+    "bytes": 5880,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/buffer.py",
+    "sha256": "f7cf576e76534ab1828d09444f865e27e66c3eb76c874e9273326be59b1bb541",
+    "bundle_sha256": "f7cf576e76534ab1828d09444f865e27e66c3eb76c874e9273326be59b1bb541",
+    "bundle_bytes": 5880
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/dr.py": {
+    "bytes": 15121,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/dr.py",
+    "sha256": "62e1258cdbf34ca39133af57bbf5aeb63faf7e96e47bf120b02d9b8eeb7c3a66",
+    "bundle_sha256": "62e1258cdbf34ca39133af57bbf5aeb63faf7e96e47bf120b02d9b8eeb7c3a66",
+    "bundle_bytes": 15121
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/env.py": {
+    "bytes": 25840,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/env.py",
+    "sha256": "94cebe50bcaa2f57e8cb7fe793be288de3e60dcf14693ff6627905e9da959aa8",
+    "bundle_sha256": "94cebe50bcaa2f57e8cb7fe793be288de3e60dcf14693ff6627905e9da959aa8",
+    "bundle_bytes": 25840
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/evaluate.py": {
+    "bytes": 9762,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/evaluate.py",
+    "sha256": "b550776f6b72962e4e4f75a91129b68fa831621249f61958a78ae18e2749fee7",
+    "bundle_sha256": "b550776f6b72962e4e4f75a91129b68fa831621249f61958a78ae18e2749fee7",
+    "bundle_bytes": 9762
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/feedback31.py": {
+    "bytes": 2463,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/feedback31.py",
+    "sha256": "f3efc0b424f5ec7c300deac1bd5b58d3e58617acfdfe9abb717d7c3e3584b81f",
+    "bundle_sha256": "f3efc0b424f5ec7c300deac1bd5b58d3e58617acfdfe9abb717d7c3e3584b81f",
+    "bundle_bytes": 2463
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/g1/__init__.py": {
+    "bytes": 0,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/g1/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_bytes": 0
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/g1/g1_constants.py": {
+    "bytes": 5837,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/g1/g1_constants.py",
+    "sha256": "55667b848fa075ef187ff82717f403365f87b9f8988a1d20c1990faf3836fe0d",
+    "bundle_sha256": "55667b848fa075ef187ff82717f403365f87b9f8988a1d20c1990faf3836fe0d",
+    "bundle_bytes": 5837
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/g1/motion_io.py": {
+    "bytes": 2388,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/g1/motion_io.py",
+    "sha256": "342975c1c4a45da3dc80340453c9cf10d8cf84586b9c34603e506f6084de5a69",
+    "bundle_sha256": "342975c1c4a45da3dc80340453c9cf10d8cf84586b9c34603e506f6084de5a69",
+    "bundle_bytes": 2388
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/kinematics.py": {
+    "bytes": 4147,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/kinematics.py",
+    "sha256": "9941b09d15dffce47fcf48aca55f4dd1bcaa21487a4fd5380a7e73854ad0f27a",
+    "bundle_sha256": "9941b09d15dffce47fcf48aca55f4dd1bcaa21487a4fd5380a7e73854ad0f27a",
+    "bundle_bytes": 4147
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/mdp.py": {
+    "bytes": 8731,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/mdp.py",
+    "sha256": "7eaac5dc01fe8e37b66481a8fb97465605e000cb40d9b841a4b223879dea583a",
+    "bundle_sha256": "7eaac5dc01fe8e37b66481a8fb97465605e000cb40d9b841a4b223879dea583a",
+    "bundle_bytes": 8731
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/mirror.py": {
+    "bytes": 1855,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/mirror.py",
+    "sha256": "59451e0d93d6e2aae36ff9c60a5edde4ac5d253f4038c1650e45e23da81fc7b9",
+    "bundle_sha256": "59451e0d93d6e2aae36ff9c60a5edde4ac5d253f4038c1650e45e23da81fc7b9",
+    "bundle_bytes": 1855
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/motion.py": {
+    "bytes": 7638,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/motion.py",
+    "sha256": "834d2b22c30bb5b3a2ad436cb409d5c8a3367bb84471946b582d4ca6278f1db0",
+    "bundle_sha256": "834d2b22c30bb5b3a2ad436cb409d5c8a3367bb84471946b582d4ca6278f1db0",
+    "bundle_bytes": 7638
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/networks.py": {
+    "bytes": 14856,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/networks.py",
+    "sha256": "63274a9f9f45d696e7ce533a85fbf70ab86f1257f0e77ef208dbc464ef86485a",
+    "bundle_sha256": "63274a9f9f45d696e7ce533a85fbf70ab86f1257f0e77ef208dbc464ef86485a",
+    "bundle_bytes": 14856
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/objective.py": {
+    "bytes": 1206,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/objective.py",
+    "sha256": "ae4964f37c17bc18a9efd973ed55de7dce7cfd7ac499ed25ea3e82e7c6c5e8bf",
+    "bundle_sha256": "ae4964f37c17bc18a9efd973ed55de7dce7cfd7ac499ed25ea3e82e7c6c5e8bf",
+    "bundle_bytes": 1206
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/optim.py": {
+    "bytes": 12141,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/optim.py",
+    "sha256": "f1358c1aebd14e4215766dccdd614cfa3cf5b8abc9c85e5b888d0661adef1816",
+    "bundle_sha256": "f1358c1aebd14e4215766dccdd614cfa3cf5b8abc9c85e5b888d0661adef1816",
+    "bundle_bytes": 12141
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/reflection31.py": {
+    "bytes": 1549,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/reflection31.py",
+    "sha256": "cbbac11d16a6f4fb1c24f2c9b0f333dc076d820f178519024fae3addd58f7ea6",
+    "bundle_sha256": "cbbac11d16a6f4fb1c24f2c9b0f333dc076d820f178519024fae3addd58f7ea6",
+    "bundle_bytes": 1549
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/robot.py": {
+    "bytes": 3000,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/robot.py",
+    "sha256": "1f3f91d00d8020325d29df72eeedcc0262d013daaa2dc45701542e02fe1733ae",
+    "bundle_sha256": "1f3f91d00d8020325d29df72eeedcc0262d013daaa2dc45701542e02fe1733ae",
+    "bundle_bytes": 3000
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/rotations.py": {
+    "bytes": 5879,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/rotations.py",
+    "sha256": "c06b07af580994a4bc71d650cd9d186e4249499ebdd0bc67833e7388cf7ae6ad",
+    "bundle_sha256": "c06b07af580994a4bc71d650cd9d186e4249499ebdd0bc67833e7388cf7ae6ad",
+    "bundle_bytes": 5879
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/sensing.py": {
+    "bytes": 11611,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/sensing.py",
+    "sha256": "765a7931039c9ebe7f524a28f60571647721bbc0503522db2589b09e4698c378",
+    "bundle_sha256": "765a7931039c9ebe7f524a28f60571647721bbc0503522db2589b09e4698c378",
+    "bundle_bytes": 11611
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/tied31.py": {
+    "bytes": 2185,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/tied31.py",
+    "sha256": "4faf39c5d91c51da93e2a3dddc1ac1052342d61ffb37975b37be1f092311139a",
+    "bundle_sha256": "4faf39c5d91c51da93e2a3dddc1ac1052342d61ffb37975b37be1f092311139a",
+    "bundle_bytes": 2185
+  },
+  "rebuild/runs/cl33/continual/src/blinkmimic/train.py": {
+    "bytes": 59642,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/continual/src/blinkmimic/train.py",
+    "sha256": "2204dfd5790ebed7b2ac40330732ab85db7e55fb728da6f3f45153c52029a77e",
+    "bundle_sha256": "2204dfd5790ebed7b2ac40330732ab85db7e55fb728da6f3f45153c52029a77e",
+    "bundle_bytes": 59642
+  },
+  "rebuild/runs/cl38/common/T1/args.json": {
+    "bytes": 1738,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/common/T1/args.json",
+    "sha256": "ffcd4f5c7e014e3891b2529069595963c92ae4f1c53f3379123d410f79074237",
+    "bundle_sha256": "3707a48dff2da535a5edb87cc77c0a7397b84809d14f723a3f758635dd642b93",
+    "bundle_bytes": 1732
+  },
+  "rebuild/runs/cl38/common/T1/last.pt": {
+    "bytes": 146587685,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/common/T1/last.pt",
+    "sha256": "adc4dc63f3887fb2f6d10d7fe12d0cb9712998e131f7abbdfe2582ca34aeaa87"
+  },
+  "rebuild/runs/cl38/common/T1/mem/joint.json": {
+    "bytes": 727,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/common/T1/mem/joint.json",
+    "sha256": "e6536c9d45ec31b54f24685876849b8c4fc8bbb637fa9c7301f0575133732867"
+  },
+  "rebuild/runs/cl38/common/T1/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/common/T1/mem/joint.npz",
+    "sha256": "f2fa953468b648a39092243b24549b8c895a512b91b1d852b188d495d7cdbd2b"
+  },
+  "rebuild/runs/cl38/common/T1/mem/moments.json": {
+    "bytes": 406,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/common/T1/mem/moments.json",
+    "sha256": "efd5c36c90dd498aa273cc877fb3804351a2d9585a58d781c47862b7a7555bb1"
+  },
+  "rebuild/runs/cl38/common/T1/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/common/T1/mem/moments.npz",
+    "sha256": "9b1ee7e7ad6eda9a7f971f60461e24c7790f52e9890c423aa2793070d4c5957e"
+  },
+  "rebuild/runs/cl38/common/T1/mem/recover.json": {
+    "bytes": 989,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/common/T1/mem/recover.json",
+    "sha256": "c485ef3eee7b237ac824792da551f4c193f75560b6da023cc13e1e9e918e5b60"
+  },
+  "rebuild/runs/cl38/common/T1/mem/recover.npz": {
+    "bytes": 15110,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/common/T1/mem/recover.npz",
+    "sha256": "10096ff57ea25eb87cee03c00125c0ba1d937684193e368e52f983cc984a04f9"
+  },
+  "rebuild/runs/cl38/common/T1/train_log.csv": {
+    "bytes": 1660,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/common/T1/train_log.csv",
+    "sha256": "78a11087286e473b485d3c39243abd72862c91549832818a0c789dc1e471db18"
+  },
+  "rebuild/runs/cl38/jacobian/T2/args.json": {
+    "bytes": 1797,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T2/args.json",
+    "sha256": "fbfb8c791b6f817110b44c5b869d629dbb279342939b2570a8700c11e6c29795",
+    "bundle_sha256": "d4f5582ff517a4c302c5e5e82873e304f8682376853efa24d59dfa790ce5efe3",
+    "bundle_bytes": 1788
+  },
+  "rebuild/runs/cl38/jacobian/T2/last.pt": {
+    "bytes": 146549093,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T2/last.pt",
+    "sha256": "dae2938f39b27019051670b4778bf03d5ca9651dc27f5f3c4c468eac99e06b09"
+  },
+  "rebuild/runs/cl38/jacobian/T2/mem/joint.json": {
+    "bytes": 726,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T2/mem/joint.json",
+    "sha256": "4b6592d1722fbe13bde1eee447b14679c322e39f7c1b93f45f124143be64fdd2"
+  },
+  "rebuild/runs/cl38/jacobian/T2/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T2/mem/joint.npz",
+    "sha256": "203a1d0b62e1e2fc3522f787138bb30bd88d9aeb70bda646fea7a2146e145e1f"
+  },
+  "rebuild/runs/cl38/jacobian/T2/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T2/mem/moments.json",
+    "sha256": "112bb93a4db6c1af124a976a3d0c30636271646cd8546bc0677f406cbfb2c55c"
+  },
+  "rebuild/runs/cl38/jacobian/T2/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T2/mem/moments.npz",
+    "sha256": "c241ad3c15f283c3c20231e5428f14fd382c766598e308c1ca33b92755caec92"
+  },
+  "rebuild/runs/cl38/jacobian/T2/mem/recover.json": {
+    "bytes": 945,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T2/mem/recover.json",
+    "sha256": "4945401101fed6b7ee8b97a4196b6c73de290ab97849cc65d58246d16c02257c"
+  },
+  "rebuild/runs/cl38/jacobian/T2/mem/recover.npz": {
+    "bytes": 4850,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T2/mem/recover.npz",
+    "sha256": "98f6f7f812daa5f3b212e5a0e92522672ffd39c0c8f12a8ff82058e57d8695d1"
+  },
+  "rebuild/runs/cl38/jacobian/T2/train_log.csv": {
+    "bytes": 1736,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T2/train_log.csv",
+    "sha256": "3ad31d9917d5293c4caafe709af22488dc873bc989f57c12389ae974792f2b6d"
+  },
+  "rebuild/runs/cl38/jacobian/T3/args.json": {
+    "bytes": 1799,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T3/args.json",
+    "sha256": "609847773c38513ad1a1a8de86bdc3732551a18188c7ac75d3ff2c141a2e6f88",
+    "bundle_sha256": "e061c0a637be872704f60e892fd3833e28388b13737a4a062e32aeb24d299139",
+    "bundle_bytes": 1790
+  },
+  "rebuild/runs/cl38/jacobian/T3/last.pt": {
+    "bytes": 146540773,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T3/last.pt",
+    "sha256": "0a3851e637b289a95738baa258dcc0423743e3f5781aacecce47c148bf66ee88"
+  },
+  "rebuild/runs/cl38/jacobian/T3/mem/joint.json": {
+    "bytes": 727,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T3/mem/joint.json",
+    "sha256": "7ff1071e3a38ffb0550562291fe3dbfab3c24be8e11d678e3b76b1ff8ac6ddab"
+  },
+  "rebuild/runs/cl38/jacobian/T3/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T3/mem/joint.npz",
+    "sha256": "3f90b130a4004f2b1021646cc0b783295872ad9a08791a1514027d78a680f5c8"
+  },
+  "rebuild/runs/cl38/jacobian/T3/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T3/mem/moments.json",
+    "sha256": "e313ec2e9b370240e5605105c80162d73901648e4978a813e91e32dc3f25636c"
+  },
+  "rebuild/runs/cl38/jacobian/T3/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T3/mem/moments.npz",
+    "sha256": "d3763cf3c576c315f0bc6d4fd97713a5b44614af54b20c01af7935bd885f67d3"
+  },
+  "rebuild/runs/cl38/jacobian/T3/mem/recover.json": {
+    "bytes": 945,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T3/mem/recover.json",
+    "sha256": "7e7a6fc2751c1ab47256719d480b89e24fcdb43cf3e2f4a91b3f41208c75e2b3"
+  },
+  "rebuild/runs/cl38/jacobian/T3/mem/recover.npz": {
+    "bytes": 4850,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T3/mem/recover.npz",
+    "sha256": "9895a67050b293424fde11b24bc5e0c7dd9185f04db9e3046ccabfb15061fa39"
+  },
+  "rebuild/runs/cl38/jacobian/T3/train_log.csv": {
+    "bytes": 1732,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T3/train_log.csv",
+    "sha256": "000e3716b5f416eb3b83eb23828d342a6bd8b08ff40022c26955f01ac3b56edb"
+  },
+  "rebuild/runs/cl38/jacobian/T4/args.json": {
+    "bytes": 1799,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T4/args.json",
+    "sha256": "61ea4b98be43fc46cc81fe644885f9fa819a101b6458476f7fc792e188b0ce62",
+    "bundle_sha256": "3ffcda711404c87653d669209d924f3e56f16349ea07dda24d690098a4d838a5",
+    "bundle_bytes": 1790
+  },
+  "rebuild/runs/cl38/jacobian/T4/last.pt": {
+    "bytes": 146544293,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T4/last.pt",
+    "sha256": "6cb53205e597adfaafeb888850b8b2283479c3ed6ad5bcd421fa09bd83e1736c"
+  },
+  "rebuild/runs/cl38/jacobian/T4/mem/joint.json": {
+    "bytes": 727,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T4/mem/joint.json",
+    "sha256": "83bbee404b4c0886934a4e80032737f27fa872f4cc6f6f1f8887af92a0581336"
+  },
+  "rebuild/runs/cl38/jacobian/T4/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T4/mem/joint.npz",
+    "sha256": "16d5c8e663466f02f0e5f3a205a2f04de2bf2770c658cba611f45981474b8a06"
+  },
+  "rebuild/runs/cl38/jacobian/T4/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T4/mem/moments.json",
+    "sha256": "38e0695ce10dc153091f198665733c128d4e85429c444a039101abc5f4b1d8b5"
+  },
+  "rebuild/runs/cl38/jacobian/T4/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T4/mem/moments.npz",
+    "sha256": "91cddef37677c66e684653f3997f9414c699393e1ce2182332ca260ce4a0492f"
+  },
+  "rebuild/runs/cl38/jacobian/T4/mem/recover.json": {
+    "bytes": 945,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T4/mem/recover.json",
+    "sha256": "94a74614fbc1ee73fdda8420ecff691f36bf83791a17581d95ec4eccadca7cfe"
+  },
+  "rebuild/runs/cl38/jacobian/T4/mem/recover.npz": {
+    "bytes": 4850,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T4/mem/recover.npz",
+    "sha256": "fb2793facc71983e752448cbbbe6c996f22547f853a0ee9ce4d75b7d8cdae409"
+  },
+  "rebuild/runs/cl38/jacobian/T4/train_log.csv": {
+    "bytes": 1747,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T4/train_log.csv",
+    "sha256": "c8b2c1baa7a619b0e7e9e73264d0670c7d5198b0aee52ed1b0f8c85355962e36"
+  },
+  "rebuild/runs/cl38/jacobian/T5/args.json": {
+    "bytes": 1799,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T5/args.json",
+    "sha256": "e6dd3cdf6fd8beda4f5f429ce1fa46d8fee8f1d46be19b9583c34396de03b1c8",
+    "bundle_sha256": "6ce65c324a53db3f21f5489f068e3cb7f1327812fa165fc5f5019fe4baba29e3",
+    "bundle_bytes": 1790
+  },
+  "rebuild/runs/cl38/jacobian/T5/last.pt": {
+    "bytes": 146560293,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T5/last.pt",
+    "sha256": "10f1c7b57038fe33d6f02c59781a064166134fdbc98bbd20e68b296f0a61f9bd"
+  },
+  "rebuild/runs/cl38/jacobian/T5/mem/joint.json": {
+    "bytes": 727,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T5/mem/joint.json",
+    "sha256": "eaf6a37cc9ac349e0e2cc23114cad8ea720ff566aed4ab0e677d450df02ba0f0"
+  },
+  "rebuild/runs/cl38/jacobian/T5/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T5/mem/joint.npz",
+    "sha256": "e992947b2d4427260e18ef232c1845d66b5b9cabc05ff13dfa29de331ec79f41"
+  },
+  "rebuild/runs/cl38/jacobian/T5/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T5/mem/moments.json",
+    "sha256": "66b4ba004177dcd6cb0b5c92c145965958bac7cf6196fe96ba761956ed84d56e"
+  },
+  "rebuild/runs/cl38/jacobian/T5/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T5/mem/moments.npz",
+    "sha256": "e1973066b0f98adafa12244fa320aac2fdb94803c98cbf7d570fb2c9832f9af0"
+  },
+  "rebuild/runs/cl38/jacobian/T5/mem/recover.json": {
+    "bytes": 981,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T5/mem/recover.json",
+    "sha256": "952033c1f6f675ef9d9c8b01d77436823d6a8499809af5e12884e02f35772e59"
+  },
+  "rebuild/runs/cl38/jacobian/T5/mem/recover.npz": {
+    "bytes": 13058,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T5/mem/recover.npz",
+    "sha256": "dda0ae191312ab04888d22f9e43e60d9e1d0844bc00243297fd86a471f76875a"
+  },
+  "rebuild/runs/cl38/jacobian/T5/train_log.csv": {
+    "bytes": 1756,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T5/train_log.csv",
+    "sha256": "4857220c4c2e9da176a9015097c48dfa0a403288751e1c4539600fd6bec29cc4"
+  },
+  "rebuild/runs/cl38/jacobian/T6/args.json": {
+    "bytes": 1799,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T6/args.json",
+    "sha256": "6b4b705e1550278966b5d70968045c3c8200fd0d35737fd19842da20c0e40231",
+    "bundle_sha256": "1bb27b1b1b429cb43c6b5f98a793d4d75da63d788db05647060df1d18b29956a",
+    "bundle_bytes": 1790
+  },
+  "rebuild/runs/cl38/jacobian/T6/last.pt": {
+    "bytes": 146554213,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T6/last.pt",
+    "sha256": "b1027bf4823caf2447bbce688031a5ce489a6b190991e0317b4e905354bce4e4"
+  },
+  "rebuild/runs/cl38/jacobian/T6/mem/joint.json": {
+    "bytes": 725,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T6/mem/joint.json",
+    "sha256": "5cab5fca0b474546668237284130b853156490d9dbfe84653b3c3053c2c63fd2"
+  },
+  "rebuild/runs/cl38/jacobian/T6/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T6/mem/joint.npz",
+    "sha256": "9e6178d1f2ebbd8d71e098c35f3e1f89e42f69c6ed23f088efc2303c837333d6"
+  },
+  "rebuild/runs/cl38/jacobian/T6/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T6/mem/moments.json",
+    "sha256": "f19e35ac338907283fa7c8d457fbfcf0fda6ba90c74110e5aaadd699649a1955"
+  },
+  "rebuild/runs/cl38/jacobian/T6/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T6/mem/moments.npz",
+    "sha256": "e987220d53b9cdca3dfee1a4826a4da3a1bc7440634541dc654801b4a7ba8ed4"
+  },
+  "rebuild/runs/cl38/jacobian/T6/mem/recover.json": {
+    "bytes": 963,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T6/mem/recover.json",
+    "sha256": "a28d0d37df7d11346f4de93f386aa953619523688ebeb9f187160b82d99a92dd"
+  },
+  "rebuild/runs/cl38/jacobian/T6/mem/recover.npz": {
+    "bytes": 8954,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T6/mem/recover.npz",
+    "sha256": "517aefb81dc7a904b411c5758239a15d655c1fdd9d500ebf709151d5cd4d9afd"
+  },
+  "rebuild/runs/cl38/jacobian/T6/train_log.csv": {
+    "bytes": 1734,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T6/train_log.csv",
+    "sha256": "d91939e2e44583370cce76b2cb32d864a08023efaa504d4f25ff50eda26eafa5"
+  },
+  "rebuild/runs/cl38/jacobian/T7/train_log.csv": {
+    "bytes": 1718,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T7/train_log.csv",
+    "sha256": "70d50ae8ed55eade78ca65b6e2000c49b2256fd4152ca2e7d707960ee99f90fe"
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/__init__.py": {
+    "bytes": 0,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_bytes": 0
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/buffer.py": {
+    "bytes": 5880,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/buffer.py",
+    "sha256": "f7cf576e76534ab1828d09444f865e27e66c3eb76c874e9273326be59b1bb541",
+    "bundle_sha256": "f7cf576e76534ab1828d09444f865e27e66c3eb76c874e9273326be59b1bb541",
+    "bundle_bytes": 5880
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/cl28_distill.py": {
+    "bytes": 2353,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/cl28_distill.py",
+    "sha256": "db9329a8f459e67e2cbb6144d0f862d1fd5e630d319901da12c06692d3fb2345",
+    "bundle_sha256": "db9329a8f459e67e2cbb6144d0f862d1fd5e630d319901da12c06692d3fb2345",
+    "bundle_bytes": 2353
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/conflict.py": {
+    "bytes": 3790,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/conflict.py",
+    "sha256": "3e0e6ffb56cae0f5f0f2f4cedccc6d0f125b7d77bfaff9d0cccee0a0b7ca4b7b",
+    "bundle_sha256": "3e0e6ffb56cae0f5f0f2f4cedccc6d0f125b7d77bfaff9d0cccee0a0b7ca4b7b",
+    "bundle_bytes": 3790
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/dr.py": {
+    "bytes": 15121,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/dr.py",
+    "sha256": "62e1258cdbf34ca39133af57bbf5aeb63faf7e96e47bf120b02d9b8eeb7c3a66",
+    "bundle_sha256": "62e1258cdbf34ca39133af57bbf5aeb63faf7e96e47bf120b02d9b8eeb7c3a66",
+    "bundle_bytes": 15121
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/env.py": {
+    "bytes": 25840,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/env.py",
+    "sha256": "94cebe50bcaa2f57e8cb7fe793be288de3e60dcf14693ff6627905e9da959aa8",
+    "bundle_sha256": "94cebe50bcaa2f57e8cb7fe793be288de3e60dcf14693ff6627905e9da959aa8",
+    "bundle_bytes": 25840
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/evaluate.py": {
+    "bytes": 9762,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/evaluate.py",
+    "sha256": "b550776f6b72962e4e4f75a91129b68fa831621249f61958a78ae18e2749fee7",
+    "bundle_sha256": "b550776f6b72962e4e4f75a91129b68fa831621249f61958a78ae18e2749fee7",
+    "bundle_bytes": 9762
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/feedback31.py": {
+    "bytes": 2463,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/feedback31.py",
+    "sha256": "f3efc0b424f5ec7c300deac1bd5b58d3e58617acfdfe9abb717d7c3e3584b81f",
+    "bundle_sha256": "f3efc0b424f5ec7c300deac1bd5b58d3e58617acfdfe9abb717d7c3e3584b81f",
+    "bundle_bytes": 2463
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/g1/__init__.py": {
+    "bytes": 0,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/g1/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_bytes": 0
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/g1/g1_constants.py": {
+    "bytes": 5837,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/g1/g1_constants.py",
+    "sha256": "55667b848fa075ef187ff82717f403365f87b9f8988a1d20c1990faf3836fe0d",
+    "bundle_sha256": "55667b848fa075ef187ff82717f403365f87b9f8988a1d20c1990faf3836fe0d",
+    "bundle_bytes": 5837
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/g1/motion_io.py": {
+    "bytes": 2388,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/g1/motion_io.py",
+    "sha256": "342975c1c4a45da3dc80340453c9cf10d8cf84586b9c34603e506f6084de5a69",
+    "bundle_sha256": "342975c1c4a45da3dc80340453c9cf10d8cf84586b9c34603e506f6084de5a69",
+    "bundle_bytes": 2388
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/kinematics.py": {
+    "bytes": 4147,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/kinematics.py",
+    "sha256": "9941b09d15dffce47fcf48aca55f4dd1bcaa21487a4fd5380a7e73854ad0f27a",
+    "bundle_sha256": "9941b09d15dffce47fcf48aca55f4dd1bcaa21487a4fd5380a7e73854ad0f27a",
+    "bundle_bytes": 4147
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/local.py": {
+    "bytes": 813,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/local.py",
+    "sha256": "e090ed0baa99c555d19d6092ed66b76fa56bfe455015359606d83bc873e1540b",
+    "bundle_sha256": "e090ed0baa99c555d19d6092ed66b76fa56bfe455015359606d83bc873e1540b",
+    "bundle_bytes": 813
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/mdp.py": {
+    "bytes": 10323,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/mdp.py",
+    "sha256": "103ded66e47e530b64c34296db6467e14f20ddbaf4686caa51158ae1efecd87a",
+    "bundle_sha256": "103ded66e47e530b64c34296db6467e14f20ddbaf4686caa51158ae1efecd87a",
+    "bundle_bytes": 10323
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/mirror.py": {
+    "bytes": 1855,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/mirror.py",
+    "sha256": "59451e0d93d6e2aae36ff9c60a5edde4ac5d253f4038c1650e45e23da81fc7b9",
+    "bundle_sha256": "59451e0d93d6e2aae36ff9c60a5edde4ac5d253f4038c1650e45e23da81fc7b9",
+    "bundle_bytes": 1855
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/motion.py": {
+    "bytes": 7638,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/motion.py",
+    "sha256": "834d2b22c30bb5b3a2ad436cb409d5c8a3367bb84471946b582d4ca6278f1db0",
+    "bundle_sha256": "834d2b22c30bb5b3a2ad436cb409d5c8a3367bb84471946b582d4ca6278f1db0",
+    "bundle_bytes": 7638
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/networks.py": {
+    "bytes": 14856,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/networks.py",
+    "sha256": "63274a9f9f45d696e7ce533a85fbf70ab86f1257f0e77ef208dbc464ef86485a",
+    "bundle_sha256": "63274a9f9f45d696e7ce533a85fbf70ab86f1257f0e77ef208dbc464ef86485a",
+    "bundle_bytes": 14856
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/objective.py": {
+    "bytes": 1206,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/objective.py",
+    "sha256": "ae4964f37c17bc18a9efd973ed55de7dce7cfd7ac499ed25ea3e82e7c6c5e8bf",
+    "bundle_sha256": "ae4964f37c17bc18a9efd973ed55de7dce7cfd7ac499ed25ea3e82e7c6c5e8bf",
+    "bundle_bytes": 1206
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/optim.py": {
+    "bytes": 12141,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/optim.py",
+    "sha256": "f1358c1aebd14e4215766dccdd614cfa3cf5b8abc9c85e5b888d0661adef1816",
+    "bundle_sha256": "f1358c1aebd14e4215766dccdd614cfa3cf5b8abc9c85e5b888d0661adef1816",
+    "bundle_bytes": 12141
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/protect34.py": {
+    "bytes": 7018,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/protect34.py",
+    "sha256": "0e906e3df8fe34ddb16f34a890809a1d77f500b1734cbea68a7d7a9da50a4a37",
+    "bundle_sha256": "0e906e3df8fe34ddb16f34a890809a1d77f500b1734cbea68a7d7a9da50a4a37",
+    "bundle_bytes": 7018
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/reflection31.py": {
+    "bytes": 1549,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/reflection31.py",
+    "sha256": "cbbac11d16a6f4fb1c24f2c9b0f333dc076d820f178519024fae3addd58f7ea6",
+    "bundle_sha256": "cbbac11d16a6f4fb1c24f2c9b0f333dc076d820f178519024fae3addd58f7ea6",
+    "bundle_bytes": 1549
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/robot.py": {
+    "bytes": 3000,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/robot.py",
+    "sha256": "1f3f91d00d8020325d29df72eeedcc0262d013daaa2dc45701542e02fe1733ae",
+    "bundle_sha256": "1f3f91d00d8020325d29df72eeedcc0262d013daaa2dc45701542e02fe1733ae",
+    "bundle_bytes": 3000
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/rotations.py": {
+    "bytes": 5879,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/rotations.py",
+    "sha256": "c06b07af580994a4bc71d650cd9d186e4249499ebdd0bc67833e7388cf7ae6ad",
+    "bundle_sha256": "c06b07af580994a4bc71d650cd9d186e4249499ebdd0bc67833e7388cf7ae6ad",
+    "bundle_bytes": 5879
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/sensing.py": {
+    "bytes": 11611,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/sensing.py",
+    "sha256": "765a7931039c9ebe7f524a28f60571647721bbc0503522db2589b09e4698c378",
+    "bundle_sha256": "765a7931039c9ebe7f524a28f60571647721bbc0503522db2589b09e4698c378",
+    "bundle_bytes": 11611
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/tied31.py": {
+    "bytes": 2185,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/tied31.py",
+    "sha256": "4faf39c5d91c51da93e2a3dddc1ac1052342d61ffb37975b37be1f092311139a",
+    "bundle_sha256": "4faf39c5d91c51da93e2a3dddc1ac1052342d61ffb37975b37be1f092311139a",
+    "bundle_bytes": 2185
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/train.py": {
+    "bytes": 60502,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/train.py",
+    "sha256": "6c2d895675f6155d0f1f3d8f0d46c39291bb2aef6f398f4f8befa28e37e0bb75",
+    "bundle_sha256": "6c2d895675f6155d0f1f3d8f0d46c39291bb2aef6f398f4f8befa28e37e0bb75",
+    "bundle_bytes": 60502
+  },
+  "rebuild/runs/cl38/jacobian_src/src/blinkmimic/variant.py": {
+    "bytes": 1376,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian_src/src/blinkmimic/variant.py",
+    "sha256": "4722db982aa658803709158a25503323efaaa2509cc60ff797f80fa07702d289",
+    "bundle_sha256": "4722db982aa658803709158a25503323efaaa2509cc60ff797f80fa07702d289",
+    "bundle_bytes": 1376
+  },
+  "rebuild/runs/cl38/memory38.py": {
+    "bytes": 13085,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/memory38.py",
+    "sha256": "1b285474efacf806fd25e6b9c6b86c50e17aacee3f060e774eedc97056548073",
+    "bundle_sha256": "1b285474efacf806fd25e6b9c6b86c50e17aacee3f060e774eedc97056548073",
+    "bundle_bytes": 13085
+  },
+  "rebuild/runs/cl46/boundary_patch46.py": {
+    "bytes": 14992,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl46/boundary_patch46.py",
+    "sha256": "2d4cf2ea705b9bed68383137786d02e44dba4cc947a5cc87f3a6903db7fd5652",
+    "bundle_sha256": "2d4cf2ea705b9bed68383137786d02e44dba4cc947a5cc87f3a6903db7fd5652",
+    "bundle_bytes": 14992
+  },
+  "rebuild/runs/cl46/continuous_prefix46.py": {
+    "bytes": 8653,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl46/continuous_prefix46.py",
+    "sha256": "2288c02f728bf2e8c44c6ec56cea013ab9171092eabaa59d9837d27cda570c60",
+    "bundle_sha256": "2288c02f728bf2e8c44c6ec56cea013ab9171092eabaa59d9837d27cda570c60",
+    "bundle_bytes": 8653
+  },
+  "rebuild/runs/cl47/compact47.py": {
+    "bytes": 11062,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl47/compact47.py",
+    "sha256": "2a198c2db277d794b206e31bcf303b3a7725759b9d4731faeb1506ee736fde15",
+    "bundle_sha256": "2a198c2db277d794b206e31bcf303b3a7725759b9d4731faeb1506ee736fde15",
+    "bundle_bytes": 11062
+  },
+  "rebuild/runs/cl47/probe47.py": {
+    "bytes": 3079,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl47/probe47.py",
+    "sha256": "84592306705ed484449af0d4450fbacaee0a74b09f9a327439048d46ddeee7b7",
+    "bundle_sha256": "84592306705ed484449af0d4450fbacaee0a74b09f9a327439048d46ddeee7b7",
+    "bundle_bytes": 3079
+  },
+  "rebuild/runs/cl47/protocol.json": {
+    "bytes": 1550,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl47/protocol.json",
+    "sha256": "f215469f6f2143c8d568b61962b567c7d9b6fddc59ec2454cd1b05fa7acf79da",
+    "bundle_sha256": "f215469f6f2143c8d568b61962b567c7d9b6fddc59ec2454cd1b05fa7acf79da",
+    "bundle_bytes": 1550
+  },
+  "rebuild/runs/cl47/stream47.py": {
+    "bytes": 15518,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl47/stream47.py",
+    "sha256": "4a8a74c85486fc4f84dba2e28304e5eca3c1e53b513db8182954a7b38808cd2d",
+    "bundle_sha256": "4a8a74c85486fc4f84dba2e28304e5eca3c1e53b513db8182954a7b38808cd2d",
+    "bundle_bytes": 15518
+  },
+  "rebuild/runs/cl48/jacobian/T6/args.json": {
+    "bytes": 1799,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian/T6/args.json",
+    "sha256": "7b67b99c71eed21ebc72a9ae1d11ac81faaef4dc83eb17ac2ee9b73955bf2329",
+    "bundle_sha256": "bbef7927eece70d887208ff0ec866fea4ac11a565939c66fc2b14b22cf50fc7c",
+    "bundle_bytes": 1790
+  },
+  "rebuild/runs/cl48/jacobian/T6/last.pt": {
+    "bytes": 146548453,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian/T6/last.pt",
+    "sha256": "4fc5c8f07ac3337ce622aabdeae84cad1dc89a4867e34e84623d2b29ad2b51f0"
+  },
+  "rebuild/runs/cl48/jacobian/T6/mem/joint.json": {
+    "bytes": 727,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian/T6/mem/joint.json",
+    "sha256": "d7b39ba5c696809a5b58e3d1a055ec61c51355d76cbbb41c75bbaa7fd033ee32"
+  },
+  "rebuild/runs/cl48/jacobian/T6/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian/T6/mem/joint.npz",
+    "sha256": "109ed9a5a821ca5353f7916473e946c2128513ce7c7eb01a9325bdc154931bcd"
+  },
+  "rebuild/runs/cl48/jacobian/T6/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian/T6/mem/moments.json",
+    "sha256": "630e7b276b155c1d15dfada7cfc6e940a60e1f8b7be38307ede220aa6a220649"
+  },
+  "rebuild/runs/cl48/jacobian/T6/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian/T6/mem/moments.npz",
+    "sha256": "5485d867056dbe2e5670db7c380367c5a188d5269e73ee5e988d2465b3a0476c"
+  },
+  "rebuild/runs/cl48/jacobian/T6/mem/recover.json": {
+    "bytes": 989,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian/T6/mem/recover.json",
+    "sha256": "13c646795e07115275d078648abb2067fb45d063f2e6dc8977c60d597373db58"
+  },
+  "rebuild/runs/cl48/jacobian/T6/mem/recover.npz": {
+    "bytes": 15110,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian/T6/mem/recover.npz",
+    "sha256": "879bcd5102ae9ba6bfdbf8cf72c1c6ed8ca116e4500883b679941f9464d04c4a"
+  },
+  "rebuild/runs/cl48/jacobian/T6/train_log.csv": {
+    "bytes": 1730,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian/T6/train_log.csv",
+    "sha256": "b8d702fb486b51a8ac5123e121968cea0c1f1b724b5a4d7d8ae08296a83af095"
+  },
+  "rebuild/runs/cl48/jacobian/T7/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian/T7/mem/moments.json",
+    "sha256": "cb8f1f46e81481bcbcc3be7deea60f5fa59c27e4752f0becb6e03b26e25a97b8"
+  },
+  "rebuild/runs/cl48/jacobian/T7/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian/T7/mem/moments.npz",
+    "sha256": "f276ce613050736af6761741d31ae72fc8b450616eacc5b9b645f91eac106ac3"
+  },
+  "rebuild/runs/cl48/jacobian/T7/train_log.csv": {
+    "bytes": 1746,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian/T7/train_log.csv",
+    "sha256": "ef5e8923044c3f10a27b448305dc86d1a18694924d3e68ce4f5b4792fdb28477"
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/__init__.py": {
+    "bytes": 0,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_bytes": 0
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/buffer.py": {
+    "bytes": 5880,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/buffer.py",
+    "sha256": "f7cf576e76534ab1828d09444f865e27e66c3eb76c874e9273326be59b1bb541",
+    "bundle_sha256": "f7cf576e76534ab1828d09444f865e27e66c3eb76c874e9273326be59b1bb541",
+    "bundle_bytes": 5880
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/cl28_distill.py": {
+    "bytes": 2353,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/cl28_distill.py",
+    "sha256": "db9329a8f459e67e2cbb6144d0f862d1fd5e630d319901da12c06692d3fb2345",
+    "bundle_sha256": "db9329a8f459e67e2cbb6144d0f862d1fd5e630d319901da12c06692d3fb2345",
+    "bundle_bytes": 2353
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/conflict.py": {
+    "bytes": 3790,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/conflict.py",
+    "sha256": "3e0e6ffb56cae0f5f0f2f4cedccc6d0f125b7d77bfaff9d0cccee0a0b7ca4b7b",
+    "bundle_sha256": "3e0e6ffb56cae0f5f0f2f4cedccc6d0f125b7d77bfaff9d0cccee0a0b7ca4b7b",
+    "bundle_bytes": 3790
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/dr.py": {
+    "bytes": 15121,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/dr.py",
+    "sha256": "62e1258cdbf34ca39133af57bbf5aeb63faf7e96e47bf120b02d9b8eeb7c3a66",
+    "bundle_sha256": "62e1258cdbf34ca39133af57bbf5aeb63faf7e96e47bf120b02d9b8eeb7c3a66",
+    "bundle_bytes": 15121
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/env.py": {
+    "bytes": 25840,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/env.py",
+    "sha256": "94cebe50bcaa2f57e8cb7fe793be288de3e60dcf14693ff6627905e9da959aa8",
+    "bundle_sha256": "94cebe50bcaa2f57e8cb7fe793be288de3e60dcf14693ff6627905e9da959aa8",
+    "bundle_bytes": 25840
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/evaluate.py": {
+    "bytes": 9762,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/evaluate.py",
+    "sha256": "b550776f6b72962e4e4f75a91129b68fa831621249f61958a78ae18e2749fee7",
+    "bundle_sha256": "b550776f6b72962e4e4f75a91129b68fa831621249f61958a78ae18e2749fee7",
+    "bundle_bytes": 9762
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/feedback31.py": {
+    "bytes": 2463,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/feedback31.py",
+    "sha256": "f3efc0b424f5ec7c300deac1bd5b58d3e58617acfdfe9abb717d7c3e3584b81f",
+    "bundle_sha256": "f3efc0b424f5ec7c300deac1bd5b58d3e58617acfdfe9abb717d7c3e3584b81f",
+    "bundle_bytes": 2463
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/g1/__init__.py": {
+    "bytes": 0,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/g1/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_bytes": 0
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/g1/g1_constants.py": {
+    "bytes": 5837,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/g1/g1_constants.py",
+    "sha256": "55667b848fa075ef187ff82717f403365f87b9f8988a1d20c1990faf3836fe0d",
+    "bundle_sha256": "55667b848fa075ef187ff82717f403365f87b9f8988a1d20c1990faf3836fe0d",
+    "bundle_bytes": 5837
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/g1/motion_io.py": {
+    "bytes": 2388,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/g1/motion_io.py",
+    "sha256": "342975c1c4a45da3dc80340453c9cf10d8cf84586b9c34603e506f6084de5a69",
+    "bundle_sha256": "342975c1c4a45da3dc80340453c9cf10d8cf84586b9c34603e506f6084de5a69",
+    "bundle_bytes": 2388
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/kinematics.py": {
+    "bytes": 4147,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/kinematics.py",
+    "sha256": "9941b09d15dffce47fcf48aca55f4dd1bcaa21487a4fd5380a7e73854ad0f27a",
+    "bundle_sha256": "9941b09d15dffce47fcf48aca55f4dd1bcaa21487a4fd5380a7e73854ad0f27a",
+    "bundle_bytes": 4147
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/local.py": {
+    "bytes": 813,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/local.py",
+    "sha256": "e090ed0baa99c555d19d6092ed66b76fa56bfe455015359606d83bc873e1540b",
+    "bundle_sha256": "e090ed0baa99c555d19d6092ed66b76fa56bfe455015359606d83bc873e1540b",
+    "bundle_bytes": 813
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/mdp.py": {
+    "bytes": 10323,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/mdp.py",
+    "sha256": "103ded66e47e530b64c34296db6467e14f20ddbaf4686caa51158ae1efecd87a",
+    "bundle_sha256": "103ded66e47e530b64c34296db6467e14f20ddbaf4686caa51158ae1efecd87a",
+    "bundle_bytes": 10323
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/mirror.py": {
+    "bytes": 1855,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/mirror.py",
+    "sha256": "59451e0d93d6e2aae36ff9c60a5edde4ac5d253f4038c1650e45e23da81fc7b9",
+    "bundle_sha256": "59451e0d93d6e2aae36ff9c60a5edde4ac5d253f4038c1650e45e23da81fc7b9",
+    "bundle_bytes": 1855
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/motion.py": {
+    "bytes": 7638,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/motion.py",
+    "sha256": "834d2b22c30bb5b3a2ad436cb409d5c8a3367bb84471946b582d4ca6278f1db0",
+    "bundle_sha256": "834d2b22c30bb5b3a2ad436cb409d5c8a3367bb84471946b582d4ca6278f1db0",
+    "bundle_bytes": 7638
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/networks.py": {
+    "bytes": 14856,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/networks.py",
+    "sha256": "63274a9f9f45d696e7ce533a85fbf70ab86f1257f0e77ef208dbc464ef86485a",
+    "bundle_sha256": "63274a9f9f45d696e7ce533a85fbf70ab86f1257f0e77ef208dbc464ef86485a",
+    "bundle_bytes": 14856
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/objective.py": {
+    "bytes": 1206,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/objective.py",
+    "sha256": "ae4964f37c17bc18a9efd973ed55de7dce7cfd7ac499ed25ea3e82e7c6c5e8bf",
+    "bundle_sha256": "ae4964f37c17bc18a9efd973ed55de7dce7cfd7ac499ed25ea3e82e7c6c5e8bf",
+    "bundle_bytes": 1206
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/optim.py": {
+    "bytes": 12141,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/optim.py",
+    "sha256": "f1358c1aebd14e4215766dccdd614cfa3cf5b8abc9c85e5b888d0661adef1816",
+    "bundle_sha256": "f1358c1aebd14e4215766dccdd614cfa3cf5b8abc9c85e5b888d0661adef1816",
+    "bundle_bytes": 12141
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/protect34.py": {
+    "bytes": 7018,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/protect34.py",
+    "sha256": "b0602f154540df2150f7994f064c134f8fca21e7c642adb7b132d4567bc951d5",
+    "bundle_sha256": "b0602f154540df2150f7994f064c134f8fca21e7c642adb7b132d4567bc951d5",
+    "bundle_bytes": 7018
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/reflection31.py": {
+    "bytes": 1549,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/reflection31.py",
+    "sha256": "cbbac11d16a6f4fb1c24f2c9b0f333dc076d820f178519024fae3addd58f7ea6",
+    "bundle_sha256": "cbbac11d16a6f4fb1c24f2c9b0f333dc076d820f178519024fae3addd58f7ea6",
+    "bundle_bytes": 1549
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/robot.py": {
+    "bytes": 3000,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/robot.py",
+    "sha256": "1f3f91d00d8020325d29df72eeedcc0262d013daaa2dc45701542e02fe1733ae",
+    "bundle_sha256": "1f3f91d00d8020325d29df72eeedcc0262d013daaa2dc45701542e02fe1733ae",
+    "bundle_bytes": 3000
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/rotations.py": {
+    "bytes": 5879,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/rotations.py",
+    "sha256": "c06b07af580994a4bc71d650cd9d186e4249499ebdd0bc67833e7388cf7ae6ad",
+    "bundle_sha256": "c06b07af580994a4bc71d650cd9d186e4249499ebdd0bc67833e7388cf7ae6ad",
+    "bundle_bytes": 5879
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/sensing.py": {
+    "bytes": 11611,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/sensing.py",
+    "sha256": "765a7931039c9ebe7f524a28f60571647721bbc0503522db2589b09e4698c378",
+    "bundle_sha256": "765a7931039c9ebe7f524a28f60571647721bbc0503522db2589b09e4698c378",
+    "bundle_bytes": 11611
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/tied31.py": {
+    "bytes": 2185,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/tied31.py",
+    "sha256": "4faf39c5d91c51da93e2a3dddc1ac1052342d61ffb37975b37be1f092311139a",
+    "bundle_sha256": "4faf39c5d91c51da93e2a3dddc1ac1052342d61ffb37975b37be1f092311139a",
+    "bundle_bytes": 2185
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/train.py": {
+    "bytes": 60502,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/train.py",
+    "sha256": "6c2d895675f6155d0f1f3d8f0d46c39291bb2aef6f398f4f8befa28e37e0bb75",
+    "bundle_sha256": "6c2d895675f6155d0f1f3d8f0d46c39291bb2aef6f398f4f8befa28e37e0bb75",
+    "bundle_bytes": 60502
+  },
+  "rebuild/runs/cl48/jacobian_src/src/blinkmimic/variant.py": {
+    "bytes": 1376,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian_src/src/blinkmimic/variant.py",
+    "sha256": "4722db982aa658803709158a25503323efaaa2509cc60ff797f80fa07702d289",
+    "bundle_sha256": "4722db982aa658803709158a25503323efaaa2509cc60ff797f80fa07702d289",
+    "bundle_bytes": 1376
+  },
+  "rebuild/runs/cl48/memory48.py": {
+    "bytes": 13085,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/memory48.py",
+    "sha256": "eab7fe5a912852e00019b087eb1e54bebab79534485586e06c6286f9526ca121",
+    "bundle_sha256": "eab7fe5a912852e00019b087eb1e54bebab79534485586e06c6286f9526ca121",
+    "bundle_bytes": 13085
+  },
+  "rebuild/runs/cl48/prepare48.py": {
+    "bytes": 5442,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/prepare48.py",
+    "sha256": "9a4d9527a47d63dcb37821c98412490f0e51ed329bea19e58fc132ec9cf25cae",
+    "bundle_sha256": "9a4d9527a47d63dcb37821c98412490f0e51ed329bea19e58fc132ec9cf25cae",
+    "bundle_bytes": 5442
+  },
+  "rebuild/runs/cl48/score48.py": {
+    "bytes": 8311,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/score48.py",
+    "sha256": "20f071a08144544280340fa6c33dd669b6902253e884a80183df58c08d0d769a",
+    "bundle_sha256": "20f071a08144544280340fa6c33dd669b6902253e884a80183df58c08d0d769a",
+    "bundle_bytes": 8311
+  },
+  "rebuild/runs/cl48/verify48.py": {
+    "bytes": 4948,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/verify48.py",
+    "sha256": "4b98b68f9af1529c08f69403553376e3c12e46f016486a906ea9f914a4a32e0d",
+    "bundle_sha256": "4b98b68f9af1529c08f69403553376e3c12e46f016486a906ea9f914a4a32e0d",
+    "bundle_bytes": 4948
+  },
+  "rebuild/runs/cl53/jacobian/T4/args.json": {
+    "bytes": 1799,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T4/args.json",
+    "sha256": "f11c6083fe4f9c36a0a1fcf494f681f1e29e6e085097f37d6127670f636590ef",
+    "bundle_sha256": "ca634dbe266554a54965ef0cb6e2ed559a9ce90753a7bf2c429e1bb6b8cda8d1",
+    "bundle_bytes": 1790
+  },
+  "rebuild/runs/cl53/jacobian/T4/last.pt": {
+    "bytes": 146554213,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T4/last.pt",
+    "sha256": "421716163496f10392c5df2925a19895a40a9a962c35d1c6756cfff6f04e822b"
+  },
+  "rebuild/runs/cl53/jacobian/T4/mem/joint.json": {
+    "bytes": 727,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T4/mem/joint.json",
+    "sha256": "d90a22918700de0af29d196bf7d3f04ce5d629e7f0d2ef957763ac31a45e3d90"
+  },
+  "rebuild/runs/cl53/jacobian/T4/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T4/mem/joint.npz",
+    "sha256": "3768b50371c97346a4f05ea280e447bc56acc4eb86d19de1e7037b95723db51c"
+  },
+  "rebuild/runs/cl53/jacobian/T4/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T4/mem/moments.json",
+    "sha256": "ab48bd599e2ad41d2481f60731018dc7be4ace357f56273dbf023c4d2abf01a4"
+  },
+  "rebuild/runs/cl53/jacobian/T4/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T4/mem/moments.npz",
+    "sha256": "97b8800379192031fbbe67dc6a5077a14b4c17c30fb68e654f51229cb2e4013c"
+  },
+  "rebuild/runs/cl53/jacobian/T4/mem/recover.json": {
+    "bytes": 963,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T4/mem/recover.json",
+    "sha256": "ff2d9e382c6ea4c42aacf083a65173c56eeac7f858527edab307d2de02d156a2"
+  },
+  "rebuild/runs/cl53/jacobian/T4/mem/recover.npz": {
+    "bytes": 8954,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T4/mem/recover.npz",
+    "sha256": "7423bc588cdf8280c6db0db9a52e1951deded7d921209373b306f0ae86b2771e"
+  },
+  "rebuild/runs/cl53/jacobian/T4/train_log.csv": {
+    "bytes": 1754,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T4/train_log.csv",
+    "sha256": "2ac3411f3e0962f176ce6719d22c4564453b672fbcd6ba5ea34e858489b3860b"
+  },
+  "rebuild/runs/cl53/jacobian/T5/args.json": {
+    "bytes": 1799,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T5/args.json",
+    "sha256": "f0ce7cf1c37f496122aed0a0a3b8e6a0a77e6a5d8c38d2c6bd0a0fa6ea31ffd3",
+    "bundle_sha256": "d2c95ce6dcb161dfde55075f090a331099d6edfebded31eaa04874c7632279f3",
+    "bundle_bytes": 1790
+  },
+  "rebuild/runs/cl53/jacobian/T5/last.pt": {
+    "bytes": 146544293,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T5/last.pt",
+    "sha256": "6c68317cf7fe02ef0f943f03e4ae646c5455868c1c5cbe8de3f39a6e033dee7f"
+  },
+  "rebuild/runs/cl53/jacobian/T5/mem/joint.json": {
+    "bytes": 727,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T5/mem/joint.json",
+    "sha256": "06064ec1288c75b5fe871cdaddcf8a708f208ad5053d8f80912c7048bff8079d"
+  },
+  "rebuild/runs/cl53/jacobian/T5/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T5/mem/joint.npz",
+    "sha256": "b6e8beef2cf765519d57a90e90ad85ab3170fd2ef3d8f7c13fe68e42d1c452c2"
+  },
+  "rebuild/runs/cl53/jacobian/T5/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T5/mem/moments.json",
+    "sha256": "bb8bebeb1459a90be9337e62318da31c93ed639c7a72eefe1e2aa806d353ff19"
+  },
+  "rebuild/runs/cl53/jacobian/T5/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T5/mem/moments.npz",
+    "sha256": "9f2f13c21f5e1a5eb67e39450c8db860292a78269550c89b10d42a8420845b91"
+  },
+  "rebuild/runs/cl53/jacobian/T5/mem/recover.json": {
+    "bytes": 945,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T5/mem/recover.json",
+    "sha256": "12e63c03676c5384c49dd81321c2d9321d586a27cf96a6ecbc871291cfc30cfe"
+  },
+  "rebuild/runs/cl53/jacobian/T5/mem/recover.npz": {
+    "bytes": 4850,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T5/mem/recover.npz",
+    "sha256": "1942deaf887ca2eb3fe8287e42f6677c55e819575eaa18a74fd52fe25a72c498"
+  },
+  "rebuild/runs/cl53/jacobian/T5/train_log.csv": {
+    "bytes": 1742,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T5/train_log.csv",
+    "sha256": "1332736bf43d34c73df264b60d154f9f5a5dbfc7c6e877921c276e4861854146"
+  },
+  "rebuild/runs/cl53/jacobian/T6/args.json": {
+    "bytes": 1799,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T6/args.json",
+    "sha256": "2530c178f89d41e839c85af9efc5a50ac5ea802288815ba75213074d5dc25a5d",
+    "bundle_sha256": "9d44416f5bbf064b524b42933c367293fb3f7a722ba57f4cfad3b01f93dc1d8f",
+    "bundle_bytes": 1790
+  },
+  "rebuild/runs/cl53/jacobian/T6/last.pt": {
+    "bytes": 146548453,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T6/last.pt",
+    "sha256": "270e25d2bce6401b481b2f23ec0f323b84f0ae49a841dc1967a98d7c11eaaeb2"
+  },
+  "rebuild/runs/cl53/jacobian/T6/mem/joint.json": {
+    "bytes": 727,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T6/mem/joint.json",
+    "sha256": "32aaa1cfa18520d3837a7ef6051b2981fdc26a039c6565704e968e49932d4c79"
+  },
+  "rebuild/runs/cl53/jacobian/T6/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T6/mem/joint.npz",
+    "sha256": "6fb85641fbaaea425fb47670fe788d99b804d8f6eb8bbc762fc6ac60f7dad2e7"
+  },
+  "rebuild/runs/cl53/jacobian/T6/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T6/mem/moments.json",
+    "sha256": "5c106aee40566db3278cad8f795a38d9cb1844f2a280cca0cfd58de301a953ff"
+  },
+  "rebuild/runs/cl53/jacobian/T6/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T6/mem/moments.npz",
+    "sha256": "ecb842534fc0bee565fab76c82a6caeb36f22cf2e073fc978787e4ec55fb7694"
+  },
+  "rebuild/runs/cl53/jacobian/T6/mem/recover.json": {
+    "bytes": 989,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T6/mem/recover.json",
+    "sha256": "7e56f0430b22c28d928a9eec8a72c9796db982444bbd09d01be2bf93f152f8c5"
+  },
+  "rebuild/runs/cl53/jacobian/T6/mem/recover.npz": {
+    "bytes": 15110,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T6/mem/recover.npz",
+    "sha256": "64ae8eba367ef8a7c7e769d43cf9f8b481c1294b0d198f374959b7aacf5e9502"
+  },
+  "rebuild/runs/cl53/jacobian/T6/train_log.csv": {
+    "bytes": 1725,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T6/train_log.csv",
+    "sha256": "de18d07a28e6ab200a1a6aabda370924042c3670a634ce132519e4b324e17a5a"
+  },
+  "rebuild/runs/cl53/jacobian/T7/train_log.csv": {
+    "bytes": 1742,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T7/train_log.csv",
+    "sha256": "635751487921192f5f16769a780894590d7a9556eee4c1ebfe10b1060792b8cd"
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/__init__.py": {
+    "bytes": 0,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_bytes": 0
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/buffer.py": {
+    "bytes": 5880,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/buffer.py",
+    "sha256": "f7cf576e76534ab1828d09444f865e27e66c3eb76c874e9273326be59b1bb541",
+    "bundle_sha256": "f7cf576e76534ab1828d09444f865e27e66c3eb76c874e9273326be59b1bb541",
+    "bundle_bytes": 5880
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/cl28_distill.py": {
+    "bytes": 2353,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/cl28_distill.py",
+    "sha256": "db9329a8f459e67e2cbb6144d0f862d1fd5e630d319901da12c06692d3fb2345",
+    "bundle_sha256": "db9329a8f459e67e2cbb6144d0f862d1fd5e630d319901da12c06692d3fb2345",
+    "bundle_bytes": 2353
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/conflict.py": {
+    "bytes": 3790,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/conflict.py",
+    "sha256": "3e0e6ffb56cae0f5f0f2f4cedccc6d0f125b7d77bfaff9d0cccee0a0b7ca4b7b",
+    "bundle_sha256": "3e0e6ffb56cae0f5f0f2f4cedccc6d0f125b7d77bfaff9d0cccee0a0b7ca4b7b",
+    "bundle_bytes": 3790
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/dr.py": {
+    "bytes": 15121,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/dr.py",
+    "sha256": "62e1258cdbf34ca39133af57bbf5aeb63faf7e96e47bf120b02d9b8eeb7c3a66",
+    "bundle_sha256": "62e1258cdbf34ca39133af57bbf5aeb63faf7e96e47bf120b02d9b8eeb7c3a66",
+    "bundle_bytes": 15121
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/env.py": {
+    "bytes": 25840,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/env.py",
+    "sha256": "94cebe50bcaa2f57e8cb7fe793be288de3e60dcf14693ff6627905e9da959aa8",
+    "bundle_sha256": "94cebe50bcaa2f57e8cb7fe793be288de3e60dcf14693ff6627905e9da959aa8",
+    "bundle_bytes": 25840
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/evaluate.py": {
+    "bytes": 9762,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/evaluate.py",
+    "sha256": "b550776f6b72962e4e4f75a91129b68fa831621249f61958a78ae18e2749fee7",
+    "bundle_sha256": "b550776f6b72962e4e4f75a91129b68fa831621249f61958a78ae18e2749fee7",
+    "bundle_bytes": 9762
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/feedback31.py": {
+    "bytes": 2463,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/feedback31.py",
+    "sha256": "f3efc0b424f5ec7c300deac1bd5b58d3e58617acfdfe9abb717d7c3e3584b81f",
+    "bundle_sha256": "f3efc0b424f5ec7c300deac1bd5b58d3e58617acfdfe9abb717d7c3e3584b81f",
+    "bundle_bytes": 2463
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/g1/__init__.py": {
+    "bytes": 0,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/g1/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_bytes": 0
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/g1/g1_constants.py": {
+    "bytes": 5837,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/g1/g1_constants.py",
+    "sha256": "55667b848fa075ef187ff82717f403365f87b9f8988a1d20c1990faf3836fe0d",
+    "bundle_sha256": "55667b848fa075ef187ff82717f403365f87b9f8988a1d20c1990faf3836fe0d",
+    "bundle_bytes": 5837
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/g1/motion_io.py": {
+    "bytes": 2388,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/g1/motion_io.py",
+    "sha256": "342975c1c4a45da3dc80340453c9cf10d8cf84586b9c34603e506f6084de5a69",
+    "bundle_sha256": "342975c1c4a45da3dc80340453c9cf10d8cf84586b9c34603e506f6084de5a69",
+    "bundle_bytes": 2388
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/kinematics.py": {
+    "bytes": 4147,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/kinematics.py",
+    "sha256": "9941b09d15dffce47fcf48aca55f4dd1bcaa21487a4fd5380a7e73854ad0f27a",
+    "bundle_sha256": "9941b09d15dffce47fcf48aca55f4dd1bcaa21487a4fd5380a7e73854ad0f27a",
+    "bundle_bytes": 4147
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/local.py": {
+    "bytes": 813,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/local.py",
+    "sha256": "e090ed0baa99c555d19d6092ed66b76fa56bfe455015359606d83bc873e1540b",
+    "bundle_sha256": "e090ed0baa99c555d19d6092ed66b76fa56bfe455015359606d83bc873e1540b",
+    "bundle_bytes": 813
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/mdp.py": {
+    "bytes": 10323,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/mdp.py",
+    "sha256": "103ded66e47e530b64c34296db6467e14f20ddbaf4686caa51158ae1efecd87a",
+    "bundle_sha256": "103ded66e47e530b64c34296db6467e14f20ddbaf4686caa51158ae1efecd87a",
+    "bundle_bytes": 10323
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/mirror.py": {
+    "bytes": 1855,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/mirror.py",
+    "sha256": "59451e0d93d6e2aae36ff9c60a5edde4ac5d253f4038c1650e45e23da81fc7b9",
+    "bundle_sha256": "59451e0d93d6e2aae36ff9c60a5edde4ac5d253f4038c1650e45e23da81fc7b9",
+    "bundle_bytes": 1855
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/motion.py": {
+    "bytes": 7638,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/motion.py",
+    "sha256": "834d2b22c30bb5b3a2ad436cb409d5c8a3367bb84471946b582d4ca6278f1db0",
+    "bundle_sha256": "834d2b22c30bb5b3a2ad436cb409d5c8a3367bb84471946b582d4ca6278f1db0",
+    "bundle_bytes": 7638
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/networks.py": {
+    "bytes": 14856,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/networks.py",
+    "sha256": "63274a9f9f45d696e7ce533a85fbf70ab86f1257f0e77ef208dbc464ef86485a",
+    "bundle_sha256": "63274a9f9f45d696e7ce533a85fbf70ab86f1257f0e77ef208dbc464ef86485a",
+    "bundle_bytes": 14856
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/objective.py": {
+    "bytes": 1206,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/objective.py",
+    "sha256": "ae4964f37c17bc18a9efd973ed55de7dce7cfd7ac499ed25ea3e82e7c6c5e8bf",
+    "bundle_sha256": "ae4964f37c17bc18a9efd973ed55de7dce7cfd7ac499ed25ea3e82e7c6c5e8bf",
+    "bundle_bytes": 1206
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/optim.py": {
+    "bytes": 12141,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/optim.py",
+    "sha256": "f1358c1aebd14e4215766dccdd614cfa3cf5b8abc9c85e5b888d0661adef1816",
+    "bundle_sha256": "f1358c1aebd14e4215766dccdd614cfa3cf5b8abc9c85e5b888d0661adef1816",
+    "bundle_bytes": 12141
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/protect34.py": {
+    "bytes": 7018,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/protect34.py",
+    "sha256": "2e14bd65654a7066f4992117afbe28dc1c26758fc102aeb6ea257a8472fbbfe7",
+    "bundle_sha256": "2e14bd65654a7066f4992117afbe28dc1c26758fc102aeb6ea257a8472fbbfe7",
+    "bundle_bytes": 7018
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/reflection31.py": {
+    "bytes": 1549,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/reflection31.py",
+    "sha256": "cbbac11d16a6f4fb1c24f2c9b0f333dc076d820f178519024fae3addd58f7ea6",
+    "bundle_sha256": "cbbac11d16a6f4fb1c24f2c9b0f333dc076d820f178519024fae3addd58f7ea6",
+    "bundle_bytes": 1549
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/robot.py": {
+    "bytes": 3000,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/robot.py",
+    "sha256": "1f3f91d00d8020325d29df72eeedcc0262d013daaa2dc45701542e02fe1733ae",
+    "bundle_sha256": "1f3f91d00d8020325d29df72eeedcc0262d013daaa2dc45701542e02fe1733ae",
+    "bundle_bytes": 3000
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/rotations.py": {
+    "bytes": 5879,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/rotations.py",
+    "sha256": "c06b07af580994a4bc71d650cd9d186e4249499ebdd0bc67833e7388cf7ae6ad",
+    "bundle_sha256": "c06b07af580994a4bc71d650cd9d186e4249499ebdd0bc67833e7388cf7ae6ad",
+    "bundle_bytes": 5879
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/sensing.py": {
+    "bytes": 11611,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/sensing.py",
+    "sha256": "765a7931039c9ebe7f524a28f60571647721bbc0503522db2589b09e4698c378",
+    "bundle_sha256": "765a7931039c9ebe7f524a28f60571647721bbc0503522db2589b09e4698c378",
+    "bundle_bytes": 11611
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/tied31.py": {
+    "bytes": 2185,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/tied31.py",
+    "sha256": "4faf39c5d91c51da93e2a3dddc1ac1052342d61ffb37975b37be1f092311139a",
+    "bundle_sha256": "4faf39c5d91c51da93e2a3dddc1ac1052342d61ffb37975b37be1f092311139a",
+    "bundle_bytes": 2185
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/train.py": {
+    "bytes": 60502,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/train.py",
+    "sha256": "6c2d895675f6155d0f1f3d8f0d46c39291bb2aef6f398f4f8befa28e37e0bb75",
+    "bundle_sha256": "6c2d895675f6155d0f1f3d8f0d46c39291bb2aef6f398f4f8befa28e37e0bb75",
+    "bundle_bytes": 60502
+  },
+  "rebuild/runs/cl53/jacobian_src/src/blinkmimic/variant.py": {
+    "bytes": 1376,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian_src/src/blinkmimic/variant.py",
+    "sha256": "4722db982aa658803709158a25503323efaaa2509cc60ff797f80fa07702d289",
+    "bundle_sha256": "4722db982aa658803709158a25503323efaaa2509cc60ff797f80fa07702d289",
+    "bundle_bytes": 1376
+  },
+  "rebuild/runs/cl53/memory53.py": {
+    "bytes": 13085,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/memory53.py",
+    "sha256": "16b480cf67473cae6554ea5d30816be322c22f5f76f3f0336a23be7b38e5b425",
+    "bundle_sha256": "16b480cf67473cae6554ea5d30816be322c22f5f76f3f0336a23be7b38e5b425",
+    "bundle_bytes": 13085
+  },
+  "rebuild/runs/cl53/prepare53.py": {
+    "bytes": 7133,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/prepare53.py",
+    "sha256": "1cf48010507f1c79d18b1b6ff2202d4eda1a985817a56ee3e1b51fd525390b4c",
+    "bundle_sha256": "1cf48010507f1c79d18b1b6ff2202d4eda1a985817a56ee3e1b51fd525390b4c",
+    "bundle_bytes": 7133
+  },
+  "rebuild/runs/cl53/protocol.json": {
+    "bytes": 2732,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/protocol.json",
+    "sha256": "5e8ae68662fc515c7fd6c2593ca43f74ff9e3f5c85ba472a325c26fb68be4d7c",
+    "bundle_sha256": "5e8ae68662fc515c7fd6c2593ca43f74ff9e3f5c85ba472a325c26fb68be4d7c",
+    "bundle_bytes": 2732
+  },
+  "rebuild/runs/cl53/score53.py": {
+    "bytes": 8342,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/score53.py",
+    "sha256": "4e2a2dd73777321f7bb6e8c5e61f2b672d74f4e77f1c0d704805b65668b3ce40",
+    "bundle_sha256": "4e2a2dd73777321f7bb6e8c5e61f2b672d74f4e77f1c0d704805b65668b3ce40",
+    "bundle_bytes": 8342
+  },
+  "rebuild/runs/cl53/verify53.py": {
+    "bytes": 5520,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/verify53.py",
+    "sha256": "b23f9cd8e0a50c3b1b912eb5eed5461e561f2c9fb9c466f30f61a4895bd77387",
+    "bundle_sha256": "b23f9cd8e0a50c3b1b912eb5eed5461e561f2c9fb9c466f30f61a4895bd77387",
+    "bundle_bytes": 5520
+  },
+  "rebuild/runs/cl63/jacobian/T4/args.json": {
+    "bytes": 1799,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T4/args.json",
+    "sha256": "273dc643414e99932a87c6eba4d4bf0a30325328585b0abe8e2703636e5778a7",
+    "bundle_sha256": "bc693b2c95a4bceed66a54dfa199ea9b470d8ced72591b2ee86d150e3189aa6c",
+    "bundle_bytes": 1790
+  },
+  "rebuild/runs/cl63/jacobian/T4/last.pt": {
+    "bytes": 146560293,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T4/last.pt",
+    "sha256": "b3ab59015a44bad169873693323dcb7ec567753362541b91f75e83adb4310bf4"
+  },
+  "rebuild/runs/cl63/jacobian/T4/mem/joint.json": {
+    "bytes": 726,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T4/mem/joint.json",
+    "sha256": "c6fde03c92059ff6a46e1555fc80a0c32bd9cea69ddb995c8be1e62d44435a9c"
+  },
+  "rebuild/runs/cl63/jacobian/T4/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T4/mem/joint.npz",
+    "sha256": "ccc337ec936e71fc564b3b848288acf52cced821634b64567e1811cdd40a0951"
+  },
+  "rebuild/runs/cl63/jacobian/T4/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T4/mem/moments.json",
+    "sha256": "113b3682b206addde76a1109c00cee1012ced3149790d839b237113c5b48bfed"
+  },
+  "rebuild/runs/cl63/jacobian/T4/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T4/mem/moments.npz",
+    "sha256": "9ad636eb0587e2a4df3ab22afe8fc56122e9edc7cfb98936787f2d95d852fbc3"
+  },
+  "rebuild/runs/cl63/jacobian/T4/mem/recover.json": {
+    "bytes": 989,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T4/mem/recover.json",
+    "sha256": "bcd2d5f73e54d572e3240c09d1e786ac36cce0d975dc81034ba9bef2890d0f75"
+  },
+  "rebuild/runs/cl63/jacobian/T4/mem/recover.npz": {
+    "bytes": 15110,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T4/mem/recover.npz",
+    "sha256": "e62d9b5be45b3de25eb03e6679df7dbefb077d8f2b56ae7da42838a8ad58cae5"
+  },
+  "rebuild/runs/cl63/jacobian/T4/train_log.csv": {
+    "bytes": 1745,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T4/train_log.csv",
+    "sha256": "cce726630d2bd0eb351c85bcb100325a2e141f73fc81dae15e5895c02c7c0ffc"
+  },
+  "rebuild/runs/cl63/jacobian/T5/args.json": {
+    "bytes": 1799,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T5/args.json",
+    "sha256": "e9c33e20441fbf49479f389d5d90d30a6bc3f2c367a2f03c7ad639a99274249e",
+    "bundle_sha256": "65205fa1faa784c23c747a62ed157accfedf25b18469bcd2d652d94e161030b2",
+    "bundle_bytes": 1790
+  },
+  "rebuild/runs/cl63/jacobian/T5/last.pt": {
+    "bytes": 146548453,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T5/last.pt",
+    "sha256": "42104f451b7c35db3a469e3be4a38d76a2e2c8737696f76b6486af174c68c906"
+  },
+  "rebuild/runs/cl63/jacobian/T5/mem/joint.json": {
+    "bytes": 727,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T5/mem/joint.json",
+    "sha256": "cc56f35f88449f838a240bb79e6a656efa7b10df1196a086decc4d567344d2ca"
+  },
+  "rebuild/runs/cl63/jacobian/T5/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T5/mem/joint.npz",
+    "sha256": "ecf95e78f18c0386647a87f7e924c84ca2bdac9de3b288a4dccb876a9f497dc0"
+  },
+  "rebuild/runs/cl63/jacobian/T5/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T5/mem/moments.json",
+    "sha256": "8ebe4ca080f7c1fa357a85a12bfbb26ffd26701e6b78aae423a66b94476e1e7f"
+  },
+  "rebuild/runs/cl63/jacobian/T5/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T5/mem/moments.npz",
+    "sha256": "b805f0850e161fb79480b636f1233889a50cbc6dc5ece09cbde503ab9e9bbc2b"
+  },
+  "rebuild/runs/cl63/jacobian/T5/mem/recover.json": {
+    "bytes": 989,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T5/mem/recover.json",
+    "sha256": "c4bd98a2c788d83fe7bc8d523e507d731fb9633630dd88ad2f9fb5edc96fd0ad"
+  },
+  "rebuild/runs/cl63/jacobian/T5/mem/recover.npz": {
+    "bytes": 15110,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T5/mem/recover.npz",
+    "sha256": "b580f3d6dd532bd32ddb5c45a83ef06e872dcc90b2ef1a1359b79da85a0bc0d9"
+  },
+  "rebuild/runs/cl63/jacobian/T5/train_log.csv": {
+    "bytes": 1736,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T5/train_log.csv",
+    "sha256": "bc6ef47a5fa48b001716b8259e8da24367d18250a4f98e5fede7be303eac47f1"
+  },
+  "rebuild/runs/cl63/jacobian/T6/args.json": {
+    "bytes": 1799,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T6/args.json",
+    "sha256": "5945a185536f6374287b977488ee44b47ce8b2567a4a228c0860357befe30194",
+    "bundle_sha256": "23b4b057ef97a81f236707526beca3387f713610a3c46b9a93b63c9457085b5c",
+    "bundle_bytes": 1790
+  },
+  "rebuild/runs/cl63/jacobian/T6/last.pt": {
+    "bytes": 146554213,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T6/last.pt",
+    "sha256": "51c62a0a4bfac9666e244b9930a9ac9734fece70de0d3bc11417e0275d035c77"
+  },
+  "rebuild/runs/cl63/jacobian/T6/mem/joint.json": {
+    "bytes": 727,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T6/mem/joint.json",
+    "sha256": "f10354e237469cd345e7b23bf7ce4504ff4de5ced4d89c7b5f2fcc2f8b61b1f6"
+  },
+  "rebuild/runs/cl63/jacobian/T6/mem/joint.npz": {
+    "bytes": 1768662,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T6/mem/joint.npz",
+    "sha256": "54300ff4e2a665819b0c03f898d0c5a6d15e1fd96be12a476c1d8124107f2137"
+  },
+  "rebuild/runs/cl63/jacobian/T6/mem/moments.json": {
+    "bytes": 468,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T6/mem/moments.json",
+    "sha256": "d898d7f91838ee79789e7a624f37ab1cc63fb5dc6ed065ebdc526accd3cd79b8"
+  },
+  "rebuild/runs/cl63/jacobian/T6/mem/moments.npz": {
+    "bytes": 11854744,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T6/mem/moments.npz",
+    "sha256": "2d6ba129571bd243dc3b23d3ce483799f2f14a8b5354789350af50312a798c09"
+  },
+  "rebuild/runs/cl63/jacobian/T6/mem/recover.json": {
+    "bytes": 963,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T6/mem/recover.json",
+    "sha256": "e1118623c19dd8309e47bed5bdc8ece869f8e2d454285520fd956edec164b537"
+  },
+  "rebuild/runs/cl63/jacobian/T6/mem/recover.npz": {
+    "bytes": 8954,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T6/mem/recover.npz",
+    "sha256": "04bc6f4e904a2420d2315db8cd1f8c233db3baf7467aa32fe2b3ae5f28acc8f3"
+  },
+  "rebuild/runs/cl63/jacobian/T6/train_log.csv": {
+    "bytes": 1726,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T6/train_log.csv",
+    "sha256": "b331204dced8546f65974712adc3e36ee217c9b0b3dc8a7199d2ace985e2bdb1"
+  },
+  "rebuild/runs/cl63/jacobian/T7/train_log.csv": {
+    "bytes": 1739,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T7/train_log.csv",
+    "sha256": "9faa08f2d5c34fafa2a5419225b3b0386eddd22782f16223ffe196fdcad585dd"
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/__init__.py": {
+    "bytes": 0,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_bytes": 0
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/buffer.py": {
+    "bytes": 5880,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/buffer.py",
+    "sha256": "f7cf576e76534ab1828d09444f865e27e66c3eb76c874e9273326be59b1bb541",
+    "bundle_sha256": "f7cf576e76534ab1828d09444f865e27e66c3eb76c874e9273326be59b1bb541",
+    "bundle_bytes": 5880
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/cl28_distill.py": {
+    "bytes": 2353,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/cl28_distill.py",
+    "sha256": "db9329a8f459e67e2cbb6144d0f862d1fd5e630d319901da12c06692d3fb2345",
+    "bundle_sha256": "db9329a8f459e67e2cbb6144d0f862d1fd5e630d319901da12c06692d3fb2345",
+    "bundle_bytes": 2353
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/conflict.py": {
+    "bytes": 3790,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/conflict.py",
+    "sha256": "3e0e6ffb56cae0f5f0f2f4cedccc6d0f125b7d77bfaff9d0cccee0a0b7ca4b7b",
+    "bundle_sha256": "3e0e6ffb56cae0f5f0f2f4cedccc6d0f125b7d77bfaff9d0cccee0a0b7ca4b7b",
+    "bundle_bytes": 3790
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/dr.py": {
+    "bytes": 15121,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/dr.py",
+    "sha256": "62e1258cdbf34ca39133af57bbf5aeb63faf7e96e47bf120b02d9b8eeb7c3a66",
+    "bundle_sha256": "62e1258cdbf34ca39133af57bbf5aeb63faf7e96e47bf120b02d9b8eeb7c3a66",
+    "bundle_bytes": 15121
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/env.py": {
+    "bytes": 25840,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/env.py",
+    "sha256": "94cebe50bcaa2f57e8cb7fe793be288de3e60dcf14693ff6627905e9da959aa8",
+    "bundle_sha256": "94cebe50bcaa2f57e8cb7fe793be288de3e60dcf14693ff6627905e9da959aa8",
+    "bundle_bytes": 25840
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/evaluate.py": {
+    "bytes": 9762,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/evaluate.py",
+    "sha256": "b550776f6b72962e4e4f75a91129b68fa831621249f61958a78ae18e2749fee7",
+    "bundle_sha256": "b550776f6b72962e4e4f75a91129b68fa831621249f61958a78ae18e2749fee7",
+    "bundle_bytes": 9762
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/feedback31.py": {
+    "bytes": 2463,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/feedback31.py",
+    "sha256": "f3efc0b424f5ec7c300deac1bd5b58d3e58617acfdfe9abb717d7c3e3584b81f",
+    "bundle_sha256": "f3efc0b424f5ec7c300deac1bd5b58d3e58617acfdfe9abb717d7c3e3584b81f",
+    "bundle_bytes": 2463
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/g1/__init__.py": {
+    "bytes": 0,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/g1/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_bytes": 0
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/g1/g1_constants.py": {
+    "bytes": 5837,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/g1/g1_constants.py",
+    "sha256": "55667b848fa075ef187ff82717f403365f87b9f8988a1d20c1990faf3836fe0d",
+    "bundle_sha256": "55667b848fa075ef187ff82717f403365f87b9f8988a1d20c1990faf3836fe0d",
+    "bundle_bytes": 5837
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/g1/motion_io.py": {
+    "bytes": 2388,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/g1/motion_io.py",
+    "sha256": "342975c1c4a45da3dc80340453c9cf10d8cf84586b9c34603e506f6084de5a69",
+    "bundle_sha256": "342975c1c4a45da3dc80340453c9cf10d8cf84586b9c34603e506f6084de5a69",
+    "bundle_bytes": 2388
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/kinematics.py": {
+    "bytes": 4147,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/kinematics.py",
+    "sha256": "9941b09d15dffce47fcf48aca55f4dd1bcaa21487a4fd5380a7e73854ad0f27a",
+    "bundle_sha256": "9941b09d15dffce47fcf48aca55f4dd1bcaa21487a4fd5380a7e73854ad0f27a",
+    "bundle_bytes": 4147
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/local.py": {
+    "bytes": 813,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/local.py",
+    "sha256": "e090ed0baa99c555d19d6092ed66b76fa56bfe455015359606d83bc873e1540b",
+    "bundle_sha256": "e090ed0baa99c555d19d6092ed66b76fa56bfe455015359606d83bc873e1540b",
+    "bundle_bytes": 813
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/mdp.py": {
+    "bytes": 10323,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/mdp.py",
+    "sha256": "103ded66e47e530b64c34296db6467e14f20ddbaf4686caa51158ae1efecd87a",
+    "bundle_sha256": "103ded66e47e530b64c34296db6467e14f20ddbaf4686caa51158ae1efecd87a",
+    "bundle_bytes": 10323
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/mirror.py": {
+    "bytes": 1855,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/mirror.py",
+    "sha256": "59451e0d93d6e2aae36ff9c60a5edde4ac5d253f4038c1650e45e23da81fc7b9",
+    "bundle_sha256": "59451e0d93d6e2aae36ff9c60a5edde4ac5d253f4038c1650e45e23da81fc7b9",
+    "bundle_bytes": 1855
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/motion.py": {
+    "bytes": 7638,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/motion.py",
+    "sha256": "834d2b22c30bb5b3a2ad436cb409d5c8a3367bb84471946b582d4ca6278f1db0",
+    "bundle_sha256": "834d2b22c30bb5b3a2ad436cb409d5c8a3367bb84471946b582d4ca6278f1db0",
+    "bundle_bytes": 7638
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/networks.py": {
+    "bytes": 14856,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/networks.py",
+    "sha256": "63274a9f9f45d696e7ce533a85fbf70ab86f1257f0e77ef208dbc464ef86485a",
+    "bundle_sha256": "63274a9f9f45d696e7ce533a85fbf70ab86f1257f0e77ef208dbc464ef86485a",
+    "bundle_bytes": 14856
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/objective.py": {
+    "bytes": 1206,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/objective.py",
+    "sha256": "ae4964f37c17bc18a9efd973ed55de7dce7cfd7ac499ed25ea3e82e7c6c5e8bf",
+    "bundle_sha256": "ae4964f37c17bc18a9efd973ed55de7dce7cfd7ac499ed25ea3e82e7c6c5e8bf",
+    "bundle_bytes": 1206
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/optim.py": {
+    "bytes": 12141,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/optim.py",
+    "sha256": "f1358c1aebd14e4215766dccdd614cfa3cf5b8abc9c85e5b888d0661adef1816",
+    "bundle_sha256": "f1358c1aebd14e4215766dccdd614cfa3cf5b8abc9c85e5b888d0661adef1816",
+    "bundle_bytes": 12141
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/protect34.py": {
+    "bytes": 7018,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/protect34.py",
+    "sha256": "3e6926e08e8f5bd781d96a84d4409d0d0e06cf813a63272a577a93008e97b380",
+    "bundle_sha256": "3e6926e08e8f5bd781d96a84d4409d0d0e06cf813a63272a577a93008e97b380",
+    "bundle_bytes": 7018
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/reflection31.py": {
+    "bytes": 1549,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/reflection31.py",
+    "sha256": "cbbac11d16a6f4fb1c24f2c9b0f333dc076d820f178519024fae3addd58f7ea6",
+    "bundle_sha256": "cbbac11d16a6f4fb1c24f2c9b0f333dc076d820f178519024fae3addd58f7ea6",
+    "bundle_bytes": 1549
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/robot.py": {
+    "bytes": 3000,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/robot.py",
+    "sha256": "1f3f91d00d8020325d29df72eeedcc0262d013daaa2dc45701542e02fe1733ae",
+    "bundle_sha256": "1f3f91d00d8020325d29df72eeedcc0262d013daaa2dc45701542e02fe1733ae",
+    "bundle_bytes": 3000
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/rotations.py": {
+    "bytes": 5879,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/rotations.py",
+    "sha256": "c06b07af580994a4bc71d650cd9d186e4249499ebdd0bc67833e7388cf7ae6ad",
+    "bundle_sha256": "c06b07af580994a4bc71d650cd9d186e4249499ebdd0bc67833e7388cf7ae6ad",
+    "bundle_bytes": 5879
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/sensing.py": {
+    "bytes": 11611,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/sensing.py",
+    "sha256": "765a7931039c9ebe7f524a28f60571647721bbc0503522db2589b09e4698c378",
+    "bundle_sha256": "765a7931039c9ebe7f524a28f60571647721bbc0503522db2589b09e4698c378",
+    "bundle_bytes": 11611
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/tied31.py": {
+    "bytes": 2185,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/tied31.py",
+    "sha256": "4faf39c5d91c51da93e2a3dddc1ac1052342d61ffb37975b37be1f092311139a",
+    "bundle_sha256": "4faf39c5d91c51da93e2a3dddc1ac1052342d61ffb37975b37be1f092311139a",
+    "bundle_bytes": 2185
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/train.py": {
+    "bytes": 60502,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/train.py",
+    "sha256": "6c2d895675f6155d0f1f3d8f0d46c39291bb2aef6f398f4f8befa28e37e0bb75",
+    "bundle_sha256": "6c2d895675f6155d0f1f3d8f0d46c39291bb2aef6f398f4f8befa28e37e0bb75",
+    "bundle_bytes": 60502
+  },
+  "rebuild/runs/cl63/jacobian_src/src/blinkmimic/variant.py": {
+    "bytes": 1376,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian_src/src/blinkmimic/variant.py",
+    "sha256": "4722db982aa658803709158a25503323efaaa2509cc60ff797f80fa07702d289",
+    "bundle_sha256": "4722db982aa658803709158a25503323efaaa2509cc60ff797f80fa07702d289",
+    "bundle_bytes": 1376
+  },
+  "rebuild/runs/cl63/memory63.py": {
+    "bytes": 13085,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/memory63.py",
+    "sha256": "bd7fab015d4d4dc702ac572ccfc98696571e9d31a6bfbed0447360433397a616",
+    "bundle_sha256": "bd7fab015d4d4dc702ac572ccfc98696571e9d31a6bfbed0447360433397a616",
+    "bundle_bytes": 13085
+  },
+  "rebuild/runs/cl63/prepare63.py": {
+    "bytes": 7133,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/prepare63.py",
+    "sha256": "34f7e1ca00586918ab28602659f05ebdff3db14b513a34e07a0b110ef584bc0b",
+    "bundle_sha256": "34f7e1ca00586918ab28602659f05ebdff3db14b513a34e07a0b110ef584bc0b",
+    "bundle_bytes": 7133
+  },
+  "rebuild/runs/cl63/protocol.json": {
+    "bytes": 3699,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/protocol.json",
+    "sha256": "778b051665833bcd53637e1782fefca3d0b9043a1d339858a15f2834bfa42dfa",
+    "bundle_sha256": "778b051665833bcd53637e1782fefca3d0b9043a1d339858a15f2834bfa42dfa",
+    "bundle_bytes": 3699
+  },
+  "rebuild/runs/cl63/score63.py": {
+    "bytes": 8342,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/score63.py",
+    "sha256": "3fa78d28d5f63c10687e08d0722a5740186f1bade59ccde49d6f857940ec6cd1",
+    "bundle_sha256": "3fa78d28d5f63c10687e08d0722a5740186f1bade59ccde49d6f857940ec6cd1",
+    "bundle_bytes": 8342
+  },
+  "rebuild/runs/cl63/verify63.py": {
+    "bytes": 5520,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/verify63.py",
+    "sha256": "f3a44b61663aad5aadf4ac08f8f939df5eec66902e7632140f0eba234a211d7d",
+    "bundle_sha256": "f3a44b61663aad5aadf4ac08f8f939df5eec66902e7632140f0eba234a211d7d",
+    "bundle_bytes": 5520
+  },
+  "rebuild/runs/cl76/build76.py": {
+    "bytes": 3702,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl76/build76.py",
+    "sha256": "17799a7c85a057c581ce4722d840f1fc83e92761c7eff6cd3ffec2f5ac5c6fcb",
+    "bundle_sha256": "17799a7c85a057c581ce4722d840f1fc83e92761c7eff6cd3ffec2f5ac5c6fcb",
+    "bundle_bytes": 3702
+  },
+  "runs/cl101/jacobian/T7/args.json": {
+    "bytes": 1802,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T7/args.json",
+    "sha256": "9b9aa6622535820b95ce3ef6a83559d8a0ef01affb5dfa5a406dcce6d881a0a2",
+    "bundle_sha256": "acc0178498d3d4331d40e59972864e1278b1f174067c4843dbfdfe6c29cfcda7",
+    "bundle_bytes": 1793
+  },
+  "runs/cl101/jacobian/T7/last.pt": {
+    "bytes": 146548453,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/jacobian/T7/last.pt",
+    "sha256": "a3abd46620ea0af82cb91b6a8e7e96f0b813aa9b9d2d70d934ada71995488795"
+  },
+  "runs/cl101/manifest.csv": {
+    "bytes": 6857,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl101/manifest.csv",
+    "sha256": "f8aee2095aaa47fb1dcda63ed0d3584c6d3272cdc33ca50c7f24face64d84e1b",
+    "bundle_sha256": "af8b2fcbd565445888666ea27171b34709cd8ec9797526d1b226cc1280c17b8d",
+    "bundle_bytes": 6737
+  },
+  "runs/cl110/score110.py": {
+    "bytes": 5633,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl110/score110.py",
+    "sha256": "0e4068c1b7fa43ac94513d12833ff8fdf596397ead2339ef6a4f60e12c6377b6",
+    "bundle_sha256": "0e4068c1b7fa43ac94513d12833ff8fdf596397ead2339ef6a4f60e12c6377b6",
+    "bundle_bytes": 5633
+  },
+  "runs/cl114/score114.py": {
+    "bytes": 6527,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl114/score114.py",
+    "sha256": "d10204e99221c41b6bbe18e30b60780f8cebcc844ceed7e40885035fa5a334ca",
+    "bundle_sha256": "d10204e99221c41b6bbe18e30b60780f8cebcc844ceed7e40885035fa5a334ca",
+    "bundle_bytes": 6527
+  },
+  "runs/cl33/score.py": {
+    "bytes": 16782,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/score.py",
+    "sha256": "a5b0086c3a033ad508887eafbb906d545d521a72e95975d271e5f221af36bcbe",
+    "bundle_sha256": "0a9560dc080fddc28d0e0a60cc878b8615019c9b037d44c7700be58e9d58d6f7",
+    "bundle_bytes": 16779
+  },
+  "runs/cl33/stock/src/blinkmimic/__init__.py": {
+    "bytes": 0,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/stock/src/blinkmimic/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_bytes": 0
+  },
+  "runs/cl33/stock/src/blinkmimic/dr.py": {
+    "bytes": 15121,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/stock/src/blinkmimic/dr.py",
+    "sha256": "62e1258cdbf34ca39133af57bbf5aeb63faf7e96e47bf120b02d9b8eeb7c3a66",
+    "bundle_sha256": "62e1258cdbf34ca39133af57bbf5aeb63faf7e96e47bf120b02d9b8eeb7c3a66",
+    "bundle_bytes": 15121
+  },
+  "runs/cl33/stock/src/blinkmimic/env.py": {
+    "bytes": 25840,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/stock/src/blinkmimic/env.py",
+    "sha256": "94cebe50bcaa2f57e8cb7fe793be288de3e60dcf14693ff6627905e9da959aa8",
+    "bundle_sha256": "94cebe50bcaa2f57e8cb7fe793be288de3e60dcf14693ff6627905e9da959aa8",
+    "bundle_bytes": 25840
+  },
+  "runs/cl33/stock/src/blinkmimic/g1/__init__.py": {
+    "bytes": 0,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/stock/src/blinkmimic/g1/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bundle_bytes": 0
+  },
+  "runs/cl33/stock/src/blinkmimic/g1/g1_constants.py": {
+    "bytes": 5837,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/stock/src/blinkmimic/g1/g1_constants.py",
+    "sha256": "55667b848fa075ef187ff82717f403365f87b9f8988a1d20c1990faf3836fe0d",
+    "bundle_sha256": "55667b848fa075ef187ff82717f403365f87b9f8988a1d20c1990faf3836fe0d",
+    "bundle_bytes": 5837
+  },
+  "runs/cl33/stock/src/blinkmimic/g1/motion_io.py": {
+    "bytes": 2388,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/stock/src/blinkmimic/g1/motion_io.py",
+    "sha256": "342975c1c4a45da3dc80340453c9cf10d8cf84586b9c34603e506f6084de5a69",
+    "bundle_sha256": "342975c1c4a45da3dc80340453c9cf10d8cf84586b9c34603e506f6084de5a69",
+    "bundle_bytes": 2388
+  },
+  "runs/cl33/stock/src/blinkmimic/kinematics.py": {
+    "bytes": 4147,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/stock/src/blinkmimic/kinematics.py",
+    "sha256": "9941b09d15dffce47fcf48aca55f4dd1bcaa21487a4fd5380a7e73854ad0f27a",
+    "bundle_sha256": "9941b09d15dffce47fcf48aca55f4dd1bcaa21487a4fd5380a7e73854ad0f27a",
+    "bundle_bytes": 4147
+  },
+  "runs/cl33/stock/src/blinkmimic/mdp.py": {
+    "bytes": 8349,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/stock/src/blinkmimic/mdp.py",
+    "sha256": "da7d28053efb98fcc49f18491379f407ebb953cf2f18a6d08d433da2a67149ce",
+    "bundle_sha256": "da7d28053efb98fcc49f18491379f407ebb953cf2f18a6d08d433da2a67149ce",
+    "bundle_bytes": 8349
+  },
+  "runs/cl33/stock/src/blinkmimic/motion.py": {
+    "bytes": 7638,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/stock/src/blinkmimic/motion.py",
+    "sha256": "834d2b22c30bb5b3a2ad436cb409d5c8a3367bb84471946b582d4ca6278f1db0",
+    "bundle_sha256": "834d2b22c30bb5b3a2ad436cb409d5c8a3367bb84471946b582d4ca6278f1db0",
+    "bundle_bytes": 7638
+  },
+  "runs/cl33/stock/src/blinkmimic/networks.py": {
+    "bytes": 13624,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/stock/src/blinkmimic/networks.py",
+    "sha256": "64ef2efb691b249dbeacc87db18d80393422a15ad481000adc0df83f69be8778",
+    "bundle_sha256": "64ef2efb691b249dbeacc87db18d80393422a15ad481000adc0df83f69be8778",
+    "bundle_bytes": 13624
+  },
+  "runs/cl33/stock/src/blinkmimic/robot.py": {
+    "bytes": 3000,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/stock/src/blinkmimic/robot.py",
+    "sha256": "1f3f91d00d8020325d29df72eeedcc0262d013daaa2dc45701542e02fe1733ae",
+    "bundle_sha256": "1f3f91d00d8020325d29df72eeedcc0262d013daaa2dc45701542e02fe1733ae",
+    "bundle_bytes": 3000
+  },
+  "runs/cl33/stock/src/blinkmimic/rotations.py": {
+    "bytes": 5879,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/stock/src/blinkmimic/rotations.py",
+    "sha256": "c06b07af580994a4bc71d650cd9d186e4249499ebdd0bc67833e7388cf7ae6ad",
+    "bundle_sha256": "c06b07af580994a4bc71d650cd9d186e4249499ebdd0bc67833e7388cf7ae6ad",
+    "bundle_bytes": 5879
+  },
+  "runs/cl33/stock/src/blinkmimic/sensing.py": {
+    "bytes": 11611,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl33/stock/src/blinkmimic/sensing.py",
+    "sha256": "765a7931039c9ebe7f524a28f60571647721bbc0503522db2589b09e4698c378",
+    "bundle_sha256": "765a7931039c9ebe7f524a28f60571647721bbc0503522db2589b09e4698c378",
+    "bundle_bytes": 11611
+  },
+  "runs/cl38/jacobian/T7/args.json": {
+    "bytes": 1799,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T7/args.json",
+    "sha256": "3b99eadc23ef91771555e4fbcabf6a2978106fb30a0f888b33557200ddce692c",
+    "bundle_sha256": "5b9adaf5dbfebb6e5066135e77f7c5b155f9d4e91c872089cb7ec25dc6b832e4",
+    "bundle_bytes": 1790
+  },
+  "runs/cl38/jacobian/T7/last.pt": {
+    "bytes": 146548453,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/jacobian/T7/last.pt",
+    "sha256": "0e53949524db29f4c725dcf9f333077f547611dede5280aade01f95882c5b9ac"
+  },
+  "runs/cl38/manifest.csv": {
+    "bytes": 6857,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/manifest.csv",
+    "sha256": "677bb4d5ec45cd073e49526a7ca0703a61ed06f99f3d2adff2ada336aefe4c7d",
+    "bundle_sha256": "a2711213ae07b8d74b4bdb47b52292c559e9ec78752185e183a1360b185035da",
+    "bundle_bytes": 6737
+  },
+  "runs/cl38/score38.py": {
+    "bytes": 8145,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl38/score38.py",
+    "sha256": "5231e1c0b2659e0c644a8f15772b15373a62404365dd3a868d31e7e6d9e57762",
+    "bundle_sha256": "5231e1c0b2659e0c644a8f15772b15373a62404365dd3a868d31e7e6d9e57762",
+    "bundle_bytes": 8145
+  },
+  "runs/cl39/codec.py": {
+    "bytes": 2307,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl39/codec.py",
+    "sha256": "0e144bf7f290d3acd18e4d5d7907ff7a45872abeaec7922aeafa788674c9a610",
+    "bundle_sha256": "0e144bf7f290d3acd18e4d5d7907ff7a45872abeaec7922aeafa788674c9a610",
+    "bundle_bytes": 2307
+  },
+  "runs/cl39/packet.py": {
+    "bytes": 3936,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl39/packet.py",
+    "sha256": "af473c7ec825a667a8e7e5027a0834552d490eb3831e696e32c92156e3353538",
+    "bundle_sha256": "af473c7ec825a667a8e7e5027a0834552d490eb3831e696e32c92156e3353538",
+    "bundle_bytes": 3936
+  },
+  "runs/cl43/impact/sparse43.py": {
+    "bytes": 4757,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl43/impact/sparse43.py",
+    "sha256": "5dcb6fd57c81223f8f14d7dc8962180406731e3de9999fac16c5e700ce91158f",
+    "bundle_sha256": "5dcb6fd57c81223f8f14d7dc8962180406731e3de9999fac16c5e700ce91158f",
+    "bundle_bytes": 4757
+  },
+  "runs/cl43/shared/fold.py": {
+    "bytes": 4750,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl43/shared/fold.py",
+    "sha256": "68e82d0acfcba70869949908975c7011dbded430fe4d6a9b98f88455a2c045f8",
+    "bundle_sha256": "68e82d0acfcba70869949908975c7011dbded430fe4d6a9b98f88455a2c045f8",
+    "bundle_bytes": 4750
+  },
+  "runs/cl43/shared/shared.py": {
+    "bytes": 6474,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl43/shared/shared.py",
+    "sha256": "c91cdb848b0d053d573cc072693eaba2684f2dda97ab0cb9d2b5bf1fb89b4da6",
+    "bundle_sha256": "c91cdb848b0d053d573cc072693eaba2684f2dda97ab0cb9d2b5bf1fb89b4da6",
+    "bundle_bytes": 6474
+  },
+  "runs/cl48/jacobian/T7/args.json": {
+    "bytes": 1799,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian/T7/args.json",
+    "sha256": "e46fc48a4bc5b226ded026d4235bab710c27904dc5fc8a78ec94b840a61b5bcc",
+    "bundle_sha256": "aaa98bb267d357b9d3db18541432c94d1e7cc8e6e454f3d938f884f219051f3d",
+    "bundle_bytes": 1790
+  },
+  "runs/cl48/jacobian/T7/last.pt": {
+    "bytes": 146554213,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/jacobian/T7/last.pt",
+    "sha256": "43e2ddf645644449d07ce146e20241825bb29838ebcf48ed27d7fba0eae3da4a"
+  },
+  "runs/cl48/manifest.csv": {
+    "bytes": 6857,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl48/manifest.csv",
+    "sha256": "5fead3a3264d1ce2e060c5dd4e9f4aad517747a5d25dd04d05627568e115de02",
+    "bundle_sha256": "fdc107be8c243201a939e82127b27df9476c15f3946c8b44e2240ce6e6a542f4",
+    "bundle_bytes": 6737
+  },
+  "runs/cl53/jacobian/T7/args.json": {
+    "bytes": 1799,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T7/args.json",
+    "sha256": "bc8ff8385fd429506dbca9ba563b11c44f1909f4feab1fb0ef59e1e047a8512b",
+    "bundle_sha256": "45043b0ed50ccfbf4e918df49e3b3855bf1bb17321b12bae52558286d578da7b",
+    "bundle_bytes": 1790
+  },
+  "runs/cl53/jacobian/T7/last.pt": {
+    "bytes": 146560293,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/jacobian/T7/last.pt",
+    "sha256": "ef94577b749bd4d9b48222b43ef451b2e570b55b6adcae62cdbd4adf8b73c040"
+  },
+  "runs/cl53/manifest.csv": {
+    "bytes": 6857,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl53/manifest.csv",
+    "sha256": "4373447862e8770e0a8f4535d3b7b4cc5a04d975d4fe26b166ea443e0a19ffef",
+    "bundle_sha256": "179479a1b1394fe02a6d238bc92f9b06087949bb09fa891bd99b26f0ed2a1c6f",
+    "bundle_bytes": 6737
+  },
+  "runs/cl63/jacobian/T7/args.json": {
+    "bytes": 1799,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T7/args.json",
+    "sha256": "d42f3f267594a8bfe1043b4ef4e910cac569bf79c154c9e9317cbd8a24e07913",
+    "bundle_sha256": "2fc096c12bba61ff4469eefc0b05407ab5f2db041cd7ee0f514239806d7dbfc3",
+    "bundle_bytes": 1790
+  },
+  "runs/cl63/jacobian/T7/last.pt": {
+    "bytes": 146544293,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/jacobian/T7/last.pt",
+    "sha256": "f61950d098b282470d59273e5a560f29ef2ef24b7e6c9c090b08d3b2b3a2ed25"
+  },
+  "runs/cl63/manifest.csv": {
+    "bytes": 6857,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl63/manifest.csv",
+    "sha256": "ea774bcc3896177bf64bb454254d9786a64b5ae7a3b32756e11289aed1c57f91",
+    "bundle_sha256": "eb9666bfc69d7a02afb62ef1eb74b18dc8ccf934a97072f4fd448d5d6d323bbe",
+    "bundle_bytes": 6737
+  },
+  "runs/cl76/g0/rolling_all.json": {
+    "bytes": 99333,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl76/g0/rolling_all.json",
+    "sha256": "e7dcdc34ca940d732f715b402368b415d34dba660651e0d1fed718e9486edbce"
+  },
+  "runs/cl76/g0/rolling_base.json": {
+    "bytes": 83509,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl76/g0/rolling_base.json",
+    "sha256": "24179dbd8a23fb2011230939dd3c04824682a072799d963a70cdad239a3db281"
+  },
+  "runs/cl76/g0/rolling_off.json": {
+    "bytes": 92815,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl76/g0/rolling_off.json",
+    "sha256": "9ff652b414a62e61afce58d9141c887ad2fb0209f33ce46c5d49d8264db249e3"
+  },
+  "runs/cl76/g1/rolling_all.json": {
+    "bytes": 99170,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl76/g1/rolling_all.json",
+    "sha256": "13fe48c95e4776195306874635826845e78ef99df9b59078245a092c9765e470"
+  },
+  "runs/cl76/g1/rolling_base.json": {
+    "bytes": 84339,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl76/g1/rolling_base.json",
+    "sha256": "524b974afa70c324f1326e3805eec22ca83582724a0c792c1551a691acb6a334"
+  },
+  "runs/cl76/g1/rolling_off.json": {
+    "bytes": 93696,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl76/g1/rolling_off.json",
+    "sha256": "d137bde323c891a13e872031fd9f2e4a7e3396793435dffd515ada1fc5e14fe2"
+  },
+  "runs/cl76/rolling/last.pt": {
+    "bytes": 27046847,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl76/rolling/last.pt",
+    "sha256": "1a09c0517d9b1e1851d1892017822dbb036e449f6a0f4aa67158029980898bf7"
+  },
+  "runs/cl76/rolling/ledger.json": {
+    "bytes": 13372,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl76/rolling/ledger.json",
+    "sha256": "552e185fee68ec1fb7a9e72e903398c49c8ffa10676f2ea6d307ef6041d44214"
+  },
+  "runs/cl76/score76.py": {
+    "bytes": 6065,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl76/score76.py",
+    "sha256": "e480a7c52f803bace67d849e5ce23e7900f11474e12a2b19cce41031bfcf5f13",
+    "bundle_sha256": "e480a7c52f803bace67d849e5ce23e7900f11474e12a2b19cce41031bfcf5f13",
+    "bundle_bytes": 6065
+  },
+  "runs/cl83/block_replay.py": {
+    "bytes": 3346,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl83/block_replay.py",
+    "sha256": "fbc2ad558e60f16d4ea5230a96e22997e7a3a7fe6a5b80f97819a5177e6dd08b",
+    "bundle_sha256": "fbc2ad558e60f16d4ea5230a96e22997e7a3a7fe6a5b80f97819a5177e6dd08b",
+    "bundle_bytes": 3346
+  },
+  "runs/cl87/g0/utility_all_return.json": {
+    "bytes": 105561,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl87/g0/utility_all_return.json",
+    "sha256": "258bf347e3e6fd1501cd801208c6424a6bf47e8b3a212df65231daa9dfbd6695"
+  },
+  "runs/cl87/g0/utility_all_stay.json": {
+    "bytes": 105199,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl87/g0/utility_all_stay.json",
+    "sha256": "5fa4161b1723bd002e18d1f3ec00b2d6f2edf83e62ed7b064b8932b759bdb368"
+  },
+  "runs/cl87/g1/utility_all_stay.json": {
+    "bytes": 104655,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl87/g1/utility_all_stay.json",
+    "sha256": "c00f1b43de4a7d53db18928837f1654ea34397c3f1102fde6818a9faa31c580b"
+  },
+  "runs/cl87/score87.py": {
+    "bytes": 16134,
+    "mode": "0o664",
+    "path": "cl-archi/runs/cl87/score87.py",
+    "sha256": "1d4758faaa73372b46e8b4e31faf188453ef82e969311bac5182b4504f2bbbee",
+    "bundle_sha256": "1d4758faaa73372b46e8b4e31faf188453ef82e969311bac5182b4504f2bbbee",
+    "bundle_bytes": 16134
+  },
+  "upstream/humantracker/eval/core/geometry.py": {
+    "bytes": 5170,
+    "mode": "0o664",
+    "path": "blinkmimic-main/logs/humantracker/four_pilot_s0_parll39z/upstream/humantracker/eval/core/geometry.py",
+    "sha256": "9dc00eea6b2dd44db67cb74980126b10193b8fb85d947a9ac142719f077c053e"
+  },
+  "upstream/humantracker/eval/core/keypoints.py": {
+    "bytes": 926,
+    "mode": "0o664",
+    "path": "blinkmimic-main/logs/humantracker/four_pilot_s0_parll39z/upstream/humantracker/eval/core/keypoints.py",
+    "sha256": "80cde3948b1976d9b2bbf7a1b0052ed06876b09e32e74e71b24587d8fd02c976"
+  },
+  "upstream/humantracker/eval/core/termination_metrics.py": {
+    "bytes": 9266,
+    "mode": "0o664",
+    "path": "blinkmimic-main/logs/humantracker/four_pilot_s0_parll39z/upstream/humantracker/eval/core/termination_metrics.py",
+    "sha256": "995f30399411c08c8d267890ee272683447faf68a045ff7fd980c225eefe344f"
+  }
+}

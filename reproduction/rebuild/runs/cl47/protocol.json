@@ -1,0 +1,10 @@
+{
+  "version": 1, "created_before_swapped_training": true,
+  "purpose": "Acquire and maintain low-rank repairs from current and previous stage only. No old references in gradient training.",
+  "old_probe": "At the acquisition boundary keep source prefixes selected from at least 2/4 successful old replicas. Minimum 35 percent, maximum median normalized risk plus 250 ticks. Affine int16 independently per task. Score all old prefixes and current clips in one batch. Count losses divided by the original full class size (unobserved members contribute zero change).",
+  "max_slots": 2, "rank": 192, "bits": 6, "min_drop_fraction": 0.20,
+  "min_lost": 2, "min_recovery_fraction": 0.50,
+  "comparison": "Two rounds each, median counts. One class change cannot trigger with fewer than 2 lost passes. Compare no slot to carried slots plus the immediately preceding policy for all newly qualifying classes. Reject any fall in median current passes, any loss over 1 pass for an individual non-target old class, a decline in total non-target old passes, nonfinite, or no net gain. Insufficient recovery on ANY targeted class fails the bundle. Try dropping the least valuable slot if bundle fails. Previous and carried candidates share one chassis. All decisions precede posthoc full scoring.",
+  "calibration": "CL38 Jacobian chronological checkpoint replay, seed 0, 500 steps per class.",
+  "transfer": "CL48 new order 1,2,3,4,5,7,6. Shared first five checkpoints. Never consult full old scores to select. Same clips and seed, no claims of IID transfer."
+}

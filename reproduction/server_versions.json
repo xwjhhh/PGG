@@ -1,0 +1,33 @@
+{
+  "gpu": [
+    "NVIDIA GeForce RTX 4090, 550.54.14",
+    "NVIDIA GeForce RTX 4090, 550.54.14"
+  ],
+  "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+  "versions": {
+    "ImageIO": "2.38.1",
+    "PyYAML": "6.0.3",
+    "glfw": "2.11.0",
+    "imageio-ffmpeg": "0.6.0",
+    "matplotlib": "3.11.2",
+    "mjlab": "1.6.0",
+    "mujoco": "3.11.0",
+    "mujoco-warp": "3.11.0",
+    "numpy": "2.5.4",
+    "nvidia-cublas-cu12": "12.8.4.1",
+    "nvidia-cuda-runtime-cu12": "12.8.90",
+    "nvidia-cudnn-cu12": "9.10.2.21",
+    "onnx": "1.23.2",
+    "packaging": "26.3",
+    "rich": "14.3.4",
+    "scipy": "1.18.1",
+    "tensorboard": "2.21.0",
+    "tensordict": "0.14.3",
+    "torch": "2.9.0+cu128",
+    "torchvision": "0.24.0",
+    "tqdm": "4.70.1",
+    "triton": "3.5.0",
+    "tyro": "1.0.16",
+    "warp-lang": "1.16.0"
+  }
+}

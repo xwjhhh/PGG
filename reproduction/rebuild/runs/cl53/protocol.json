@@ -1,0 +1,22 @@
+{
+  "name": "CL53 category-order robustness stream",
+  "order": ["walk", "run", "sprint", "fight", "jump", "fall", "dance"],
+  "cl38_source_task_ids": [1, 2, 3, 6, 4, 7, 5],
+  "counts": [12, 4, 2, 5, 3, 6, 8],
+  "reused_stages": [1, 2, 3],
+  "training_stages": [4, 5, 6, 7],
+  "iterations_per_stage": 500,
+  "seed": 0,
+  "checkpoint_policy": "last.pt only",
+  "gpu": 1,
+  "deadline_local": "2026-12-21T19:53:00+08:00",
+  "training_data": "Current stage only. Prior stage inputs are checkpoint, joint moments, recovery statistics, and sealed decision metadata.",
+  "evaluation": "Four replica strict whole body HumanTracker success on the current stage. No full set before sealed T7 decision.",
+  "stage_handoff": "Before stage t starts, state/T(t-1).json must bind t-1, this protocol hash, the previous training checkpoint hash, and state/T(t-1)/last.pt hash.",
+  "purpose": "Prospective order test. Check whether correction admission remains useful under a different category order. This is one seed and training-set evidence.",
+  "memory": "Reuse three cached CL47 int16 probes for the shared prefix. At each subsequent nonterminal stage, use the CL46 risk prefix builder on the current full task only. Two BF16 probe acquisition repeats. A class with no mastered clip has no measurable anchor, it cannot trigger. Report uncovered classes.",
+  "selector": "CL52 threshold with empirical no-current-activation check. For any previous class losing >=2 and >=20% of full replica count relative to acquisition, propose a correction from the prior sealed bank if available or the immediately prior training model. At least two lost passes needed to join an existing correction. At most two slots by loss/byte. Recompress using previous joint summary. Class-wise admission and reduction using frozen trace52.compare. No later checkpoint or complete old references are consulted. Single seed 0.",
+  "screen": "Two repeats. Old probe prefixes plus all current files. Deployment BF16. Two paired comparisons OFF/ON then ON/OFF. Report all raw changes, rejected candidates and suppressed contexts. No full evaluation before final decision.",
+  "endpoint": "After final seal, compute fully paired independent reruns ON/OFF then OFF/ON of T7 on 40x4. Also all previous learned classes for stages T4..T6. Success requires median full strict T7 improvement >=4 with no loss of median current task passes and no nonfinite outcomes. Report adverse effects and closed-loop trigger calibration regardless of pass.",
+  "storage": "Audit checkpoint copies are not available as selector teachers. Count operational full training checkpoint, temporary prior model, statistics, int16 probes, deployable bank, peak GPU allocation and time separately."
+}

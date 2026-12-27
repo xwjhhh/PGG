@@ -1,0 +1,4 @@
+* text=auto
+/reproduction/runs/** -text
+/reproduction/rebuild/** -text
+/reproduction/audit/server_files.json -text

@@ -1,0 +1,56 @@
+{
+  "name": "CL63. Protect previously reliable motions when a correction can actually recover them.",
+  "order": [
+    "walk",
+    "run",
+    "sprint",
+    "dance",
+    "fall",
+    "fight",
+    "jump"
+  ],
+  "cl38_source_task_ids": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    6,
+    4
+  ],
+  "counts": [
+    12,
+    4,
+    2,
+    8,
+    6,
+    5,
+    3
+  ],
+  "reused_stages": [
+    1,
+    2,
+    3
+  ],
+  "training_stages": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "iterations_per_stage": 500,
+  "seed": 0,
+  "checkpoint_policy": "last.pt only",
+  "gpu": 0,
+  "deadline_local": "2026-12-21T19:48:00+08:00",
+  "training_data": "Current stage only. Prior stage inputs are checkpoint, joint moments, recovery statistics, and sealed decision metadata.",
+  "evaluation": "Four replica strict whole body HumanTracker success on the current stage. No full set before sealed T7 decision.",
+  "stage_handoff": "Before stage t starts, state/T(t-1).json must bind t-1, this protocol hash, the previous training checkpoint hash, and state/T(t-1)/last.pt hash.",
+  "purpose": "Positive transfer on another motion may hide a loss in the same class. Do stable clip-specific losses, followed by paired correction trials, identify useful patches missed by a net class-loss alarm? A new order, not a head-to-head retraining comparison. One seed, train set.",
+  "memory": "Reuse three cached CL47 int16 probes for the shared prefix. At each subsequent nonterminal stage, use the CL46 risk prefix builder on the current full task only. Two BF16 probe acquisition repeats. A class with no mastered clip has no measurable anchor, it cannot trigger. Report uncovered classes.",
+  "selector": "Measure acquisition floor per retained clip across two measurements. At every subsequent boundary subtract the highest current count across the two screens. Sum positive parts within each old class. A total >=2 nominates a counterfactual trial for this class. Retain the CL53 net severe alarm for reporting only. Use existing slots when applicable or immediately previous policy, fit on joint summary, rank by stable losses per byte, max two slots. In addition to all trace52.compare checks, each target needs raw paired gains >=2 in BOTH trials. Prune inadequate targets and retest. If no candidate survives, deploy bare policy. All active training and audits here use physical GPU0. Cached T1-T3 prefix acquisitions and training snapshots were collected earlier on other hardware.",
+  "screen": "Two repeats. Old probe prefixes plus all current files. Deployment BF16. Two paired comparisons OFF/ON then ON/OFF. Report all raw changes, rejected candidates and suppressed contexts. No full evaluation before final decision.",
+  "endpoint": "Seal all decisions before any full historical audit. Per admitted class count at least two extra full passes in BOTH rounds as a useful correction. Report both proposal rules versus severe full loss, with per-round sensitivity. No utility imputation for untested targets. Require >=4 median net T7 strict gains, no median T7 last class loss, no nonfinite. Added-value evidence requires at least one non-severe proposed and admitted class with >=2 full gains in both rounds. Does not establish a causal comparison against a different bank.",
+  "storage": "Audit checkpoint copies are not available as selector teachers. Count operational full training checkpoint, temporary prior model, statistics, int16 probes, deployable bank, peak GPU allocation and time separately.",
+  "cost": "Report total boundary time, training time, retained evaluation memory, deployed bytes, peak torch allocation, active and padded MAC. First 3 reused classes require no fresh training. No periodic checkpoints."
+}

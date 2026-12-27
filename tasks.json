@@ -1,0 +1,20 @@
+{
+  "orders": [38, 48, 53, 63, 101],
+  "seeds": [0, 1, 2],
+  "pilot": [38, 0],
+  "humantracker_batch": 64,
+  "tasks": [
+    {"id":"01", "scope":"pilot", "methods":["fixed456"], "title":"固定名单 T4、T5、T6", "paper":"动机。只停用 T1–T3，保留 T5 原修正，隔离人工替换的影响。", "metrics":"严格通过率、完成度、调用占比"},
+    {"id":"02", "scope":"offline", "reports":["confusion"], "title":"离线路由混淆矩阵", "paper":"动机。读取已有 CL76 每片候选统计，判断路由有多少错误。", "metrics":"7×7 计数和行百分比、逐步命中率、逐段众数命中率"},
+    {"id":"03", "scope":"pilot", "methods":["never","task_id"], "reports":["oracle"], "title":"给定正确任务编号", "paper":"动机。与主干逐片配对，T7 没有历史修正，单列为检查组。", "metrics":"严格通过数下降的片段数、完成度下降数、逐片差值"},
+    {"id":"04", "scope":"pilot", "methods":["gain_accuracy"], "reports":["gain"], "title":"同状态配对验证收益预测", "paper":"方法验证。保存状态，真跑主干和候选两条分支，对照世界模型预测。", "metrics":"预测收益符号准确率、平衡准确率、分来源混淆计数"},
+    {"id":"05", "scope":"matrix", "methods":["never","always","fixed456","task_id","gain_accuracy","stay","hindsight","return"], "reports":["oracle","gain","routes"], "title":"五种顺序与三个训练种子", "paper":"主表与动机复核。逐组准备同一 T7 和六组修正，复用已完成的优先实验。", "metrics":"严格通过率、完成度、调用率、路由混淆、变差数、预测准确率"},
+    {"id":"06", "scope":"matrix", "methods":["dwell","reference","true_gate"], "title":"同权重门控基线", "paper":"对照。连续确认 32 步、仅参考一致性、仿真器当前块真实收益。", "metrics":"严格通过率、完成度、调用占比、切换次数"},
+    {"id":"07", "scope":"matrix", "methods":["single","h8","h16","no_xi"], "title":"门控消融", "paper":"消融。与 stay 的累积收益、32 步推演和完整 ξ 对照，每次改变一项。", "metrics":"严格通过率、完成度、相对 stay 的配对差值"},
+    {"id":"08", "scope":"joint", "methods":["joint"], "title":"等预算联合训练", "paper":"公平性。每个种子只联合训练一次，40 段混合采样，匹配迭代和交互步数。", "metrics":"3500 次迭代、37675008 个环境步、严格通过率、完成度"},
+    {"id":"09", "scope":"offline", "reports":["protocol"], "title":"PS01 与联合训练差距", "paper":"讨论。分别计算门控相对顺序主干、顺序主干相对联合训练的差值。", "metrics":"历史均值和样本标准差、同种子配对差值（百分点）"},
+    {"id":"10", "scope":"offline", "reports":["categories"], "title":"七类动作分别表现", "paper":"结果分析。按真实类别对齐各任务顺序，分开归档重复与新增训练种子。", "metrics":"每类严格通过率、完成度、片段数"},
+    {"id":"11", "scope":"summary", "reports":["summary","gain","routes","oracle","protocol","categories","extra"], "title":"主表和消融汇总", "paper":"主表、动机、消融。检查五顺序和种子覆盖，按训练种子等权统计。", "metrics":"各顺序均值与样本标准差、总体均值、配对差、缺失组合"},
+    {"id":"12", "scope":"heldout", "methods":["never","always","stay","joint"], "reports":["heldout"], "title":"HumanTracker 未见动作", "paper":"泛化。冻结模型，在外部官方测试集 2500 段上评测，不使用任务编号。", "metrics":"严格通过率、官方通过率、完成度、分组均值及样本标准差"}
+  ]
+}
